@@ -21,7 +21,8 @@ final class StartPageView: UIView, UICollectionViewDataSource, UICollectionViewD
         collection.register(FavoriteCell.self, forCellWithReuseIdentifier: "f")
         shieldCard.backgroundColor = .secondarySystemBackground; shieldCard.layer.cornerRadius = 20
         shieldLabel.font = .systemFont(ofSize: 14); shieldLabel.textColor = .secondaryLabel; shieldLabel.numberOfLines = 0
-        for v in [titleLabel, subLabel, collection, shieldCard] { v.translatesAutoresizingMaskIntoConstraints = false; addSubview(v) }
+        for v in [titleLabel, subLabel, shieldCard] { v.translatesAutoresizingMaskIntoConstraints = false; addSubview(v) }
+        collection.translatesAutoresizingMaskIntoConstraints = false; addSubview(collection)
         shieldLabel.translatesAutoresizingMaskIntoConstraints = false; shieldCard.addSubview(shieldLabel)
         NSLayoutConstraint.activate([
             titleLabel.topAnchor.constraint(equalTo: topAnchor, constant: 28),
