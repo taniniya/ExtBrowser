@@ -99,5 +99,9 @@ final class ExtensionManager: NSObject {
         }
         return out
     }
-    func jsonString(_ s: String) -> String { String(data: try! JSONSerialization.data(withJSONObject: [s]), options: []) .dropFirst().dropLast().description }
+    func jsonString(_ s: String) -> String {
+        let data = try! JSONSerialization.data(withJSONObject: [s])
+        let arr = String(data: data, encoding: .utf8)!
+        return String(arr.dropFirst().dropLast())
+    }
 }
