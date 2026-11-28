@@ -29,9 +29,9 @@ jobs:
         with:
           name: ExtBrowser-unsigned-ipa
           path: build/ExtBrowser-unsigned.ipa
-      - name: Publish IPA to Release v0.1.0
+      - name: Publish IPA to Release v0.2.0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v0.1.0 --title "TaniBrowser v0.1.0" --notes "Unsigned IPA for iOS 15. Install via SideStore/AltStore/TrollStore." || true
-          gh release upload v0.1.0 build/ExtBrowser-unsigned.ipa --clobber
+          gh release create v0.2.0 --title "TaniBrowser v0.2.0" --notes "Unsigned IPA for iOS 15. Install via SideStore/AltStore/TrollStore." || true
+          gh release upload v0.2.0 build/ExtBrowser-unsigned.ipa --clobber

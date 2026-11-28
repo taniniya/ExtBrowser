@@ -8,9 +8,9 @@ enum CosmeticInjector {
         return """
         (() => {
           const SEL = \(json);
-          const hide = () => { for (const s of SEL) { try {
-            document.querySelectorAll(s).forEach(el => { el.style.setProperty('display','none','important'); el.setAttribute('data-tani-hidden','1'); });
-          } catch(e){} } };
+          const hide = () => { let n = 0; for (const s of SEL) { try {
+            document.querySelectorAll(s).forEach(el => { if (!el.hasAttribute('data-tani-hidden')) { n++; } el.style.setProperty('display','none','important'); el.setAttribute('data-tani-hidden','1'); });
+          } catch(e){} } if (n > 0) { try { window.webkit.messageHandlers.adblock.postMessage({count: n}); } catch(e){} } };
           hide();
           new MutationObserver(() => hide()).observe(document.documentElement, {childList:true, subtree:true});
           document.addEventListener('DOMContentLoaded', hide);
