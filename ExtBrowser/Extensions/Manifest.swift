@@ -1,1 +1,40 @@
-aW1wb3J0IEZvdW5kYXRpb24Kc3RydWN0IE1hbmlmZXN0OiBDb2RhYmxlIHsKICAgIHZhciBtYW5pZmVzdF92ZXJzaW9uOiBJbnQgPSAyCiAgICB2YXIgbmFtZTogU3RyaW5nID0gImV4dGVuc2lvbiIKICAgIHZhciB2ZXJzaW9uOiBTdHJpbmcgPSAiMCIKICAgIHZhciBkZXNjcmlwdGlvbjogU3RyaW5nPwogICAgc3RydWN0IENvbnRlbnRTY3JpcHQ6IENvZGFibGUgewogICAgICAgIHZhciBtYXRjaGVzOiBbU3RyaW5nXSA9IFtdCiAgICAgICAgdmFyIGV4Y2x1ZGVfbWF0Y2hlczogW1N0cmluZ10/CiAgICAgICAgdmFyIGpzOiBbU3RyaW5nXT87IHZhciBjc3M6IFtTdHJpbmddPwogICAgICAgIHZhciBydW5fYXQ6IFN0cmluZz8gLy8gZG9jdW1lbnRfc3RhcnQgLyBkb2N1bWVudF9lbmQgLyBkb2N1bWVudF9pZGxlCiAgICAgICAgdmFyIGFsbF9mcmFtZXM6IEJvb2w/CiAgICB9CiAgICB2YXIgY29udGVudF9zY3JpcHRzOiBbQ29udGVudFNjcmlwdF0/CiAgICBzdHJ1Y3QgQmFja2dyb3VuZDogQ29kYWJsZSB7IHZhciBzY3JpcHRzOiBbU3RyaW5nXT87IHZhciBzZXJ2aWNlX3dvcmtlcjogU3RyaW5nPzsgdmFyIHBhZ2U6IFN0cmluZz8gfQogICAgdmFyIGJhY2tncm91bmQ6IEJhY2tncm91bmQ/CiAgICBzdHJ1Y3QgQWN0aW9uOiBDb2RhYmxlIHsgdmFyIGRlZmF1bHRfcG9wdXA6IFN0cmluZz87IHZhciBkZWZhdWx0X3RpdGxlOiBTdHJpbmc/IH0KICAgIHZhciBhY3Rpb246IEFjdGlvbj87IHZhciBicm93c2VyX2FjdGlvbjogQWN0aW9uPzsgdmFyIHBhZ2VfYWN0aW9uOiBBY3Rpb24/CiAgICB2YXIgb3B0aW9uc19wYWdlOiBTdHJpbmc/CiAgICB2YXIgcGVybWlzc2lvbnM6IFtTdHJpbmddPwogICAgdmFyIGRlY2xhcmF0aXZlX25ldF9yZXF1ZXN0OiBEZWNsYXJhdGl2ZU5ldFJlcXVlc3Q/CiAgICBzdHJ1Y3QgRGVjbGFyYXRpdmVOZXRSZXF1ZXN0OiBDb2RhYmxlIHsKICAgICAgICBzdHJ1Y3QgUnVsZVNldDogQ29kYWJsZSB7IHZhciBpZDogU3RyaW5nOyB2YXIgZW5hYmxlZDogQm9vbD87IHZhciBwYXRoOiBTdHJpbmcgfQogICAgICAgIHZhciBydWxlX3Jlc291cmNlczogW1J1bGVTZXRdPwogICAgfQogICAgdmFyIHBvcHVwUGF0aDogU3RyaW5nPyB7IGFjdGlvbj8uZGVmYXVsdF9wb3B1cCA/PyBicm93c2VyX2FjdGlvbj8uZGVmYXVsdF9wb3B1cCA/PyBwYWdlX2FjdGlvbj8uZGVmYXVsdF9wb3B1cCB9Cn0Kc3RydWN0IEluc3RhbGxlZEV4dGVuc2lvbjogQ29kYWJsZSB7CiAgICB2YXIgaWQ6IFN0cmluZzsgdmFyIGRpck5hbWU6IFN0cmluZzsgdmFyIG1hbmlmZXN0OiBNYW5pZmVzdAogICAgdmFyIGVuYWJsZWQ6IEJvb2wgPSB0cnVlCn0KZnVuYyBtYXRjaFBhdHRlcm4oXyBwYXR0ZXJuOiBTdHJpbmcsIG1hdGNoZXNVUkwgdXJsOiBVUkwpIC0+IEJvb2wgewogICAgLy8gQ2hyb21lIG1hdGNoIHBhdHRlcm46IDxzY2hlbWU+Oi8vPGhvc3Q+LzxwYXRoPiAgKOewoeaYk+Wun+ijhTogKiDjga/jg6/jgqTjg6vjg4njgqvjg7zjg4kpCiAgICBpZiBwYXR0ZXJuID09ICI8YWxsX3VybHM+IiB7IHJldHVybiB0cnVlIH0KICAgIGxldCBlc2MgPSBOU1JlZ3VsYXJFeHByZXNzaW9uLmVzY2FwZWRQYXR0ZXJuKGZvcjogcGF0dGVybikKICAgICAgICAucmVwbGFjaW5nT2NjdXJyZW5jZXMob2Y6ICJcXCoiLCB3aXRoOiAiLioiKQogICAgbGV0IHJlID0gdHJ5PyBOU1JlZ3VsYXJFeHByZXNzaW9uKHBhdHRlcm46ICJeIiArIGVzYyArICIkIikKICAgIGxldCBzID0gdXJsLmFic29sdXRlU3RyaW5nCiAgICByZXR1cm4gcmU/LmZpcnN0TWF0Y2goaW46IHMsIHJhbmdlOiBOU1JhbmdlKHMuc3RhcnRJbmRleC4uLiwgaW46IHMpKSAhPSBuaWwKfQo=
+import Foundation
+struct Manifest: Codable {
+    var manifest_version: Int = 2
+    var name: String = "extension"
+    var version: String = "0"
+    var description: String?
+    struct ContentScript: Codable {
+        var matches: [String] = []
+        var exclude_matches: [String]?
+        var js: [String]?; var css: [String]?
+        var run_at: String? // document_start / document_end / document_idle
+        var all_frames: Bool?
+    }
+    var content_scripts: [ContentScript]?
+    struct Background: Codable { var scripts: [String]?; var service_worker: String?; var page: String? }
+    var background: Background?
+    struct Action: Codable { var default_popup: String?; var default_title: String? }
+    var action: Action?; var browser_action: Action?; var page_action: Action?
+    var options_page: String?
+    var permissions: [String]?
+    var declarative_net_request: DeclarativeNetRequest?
+    struct DeclarativeNetRequest: Codable {
+        struct RuleSet: Codable { var id: String; var enabled: Bool?; var path: String }
+        var rule_resources: [RuleSet]?
+    }
+    var popupPath: String? { action?.default_popup ?? browser_action?.default_popup ?? page_action?.default_popup }
+}
+struct InstalledExtension: Codable {
+    var id: String; var dirName: String; var manifest: Manifest
+    var enabled: Bool = true
+}
+func matchPattern(_ pattern: String, matchesURL url: URL) -> Bool {
+    // Chrome match pattern: <scheme>://<host>/<path>  (簡易実装: * はワイルドカード)
+    if pattern == "<all_urls>" { return true }
+    let esc = NSRegularExpression.escapedPattern(for: pattern)
+        .replacingOccurrences(of: "\\*", with: ".*")
+    let re = try? NSRegularExpression(pattern: "^" + esc + "$")
+    let s = url.absoluteString
+    return re?.firstMatch(in: s, range: NSRange(s.startIndex..., in: s)) != nil
+}

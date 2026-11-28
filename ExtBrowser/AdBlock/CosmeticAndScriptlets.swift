@@ -1,1 +1,47 @@
-aW1wb3J0IEZvdW5kYXRpb24KZW51bSBDb3NtZXRpY0luamVjdG9yIHsKICAgIC8vLyDlvozjgYvjgonlt67jgZfovrzjgb7jgozjgovluoPlkYrjgavjgoLlirnjgY/jgojjgYYgTXV0YXRpb25PYnNlcnZlciDjgaflho3pgannlKjjgZnjgovjgIIKICAgIC8vLyBkaXNwbGF5Om5vbmUg44Gu5LiA5ousIHN0eWxlIOOBoOOBkeOBoOOBqCBTUEEg44Gn5Yml44GM44GV44KM44KL5LqL5L6L44GM44GC44KL44Gf44KB44CB5a6f6KaB57Sg44G444GuIHN0eWxlIOS7mOS4juOCguS9teeUqOOAggogICAgc3RhdGljIGZ1bmMganMoc2VsZWN0b3JzOiBbU3RyaW5nXSkgLT4gU3RyaW5nIHsKICAgICAgICBsZXQgZGF0YSA9IHRyeSEgSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDogc2VsZWN0b3JzKQogICAgICAgIGxldCBqc29uID0gU3RyaW5nKGRhdGE6IGRhdGEsIGVuY29kaW5nOiAudXRmOCkhCiAgICAgICAgcmV0dXJuICIiIgogICAgICAgICgoKSA9PiB7CiAgICAgICAgICBjb25zdCBTRUwgPSBcKGpzb24pOwogICAgICAgICAgY29uc3QgaGlkZSA9ICgpID0+IHsgZm9yIChjb25zdCBzIG9mIFNFTCkgeyB0cnkgewogICAgICAgICAgICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKHMpLmZvckVhY2goZWwgPT4geyBlbC5zdHlsZS5zZXRQcm9wZXJ0eSgnZGlzcGxheScsJ25vbmUnLCdpbXBvcnRhbnQnKTsgZWwuc2V0QXR0cmlidXRlKCdkYXRhLXRhbmktaGlkZGVuJywnMScpOyB9KTsKICAgICAgICAgIH0gY2F0Y2goZSl7fSB9IH07CiAgICAgICAgICBoaWRlKCk7CiAgICAgICAgICBuZXcgTXV0YXRpb25PYnNlcnZlcigoKSA9PiBoaWRlKCkpLm9ic2VydmUoZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LCB7Y2hpbGRMaXN0OnRydWUsIHN1YnRyZWU6dHJ1ZX0pOwogICAgICAgICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignRE9NQ29udGVudExvYWRlZCcsIGhpZGUpOwogICAgICAgIH0pKCk7CiAgICAgICAgIiIiCiAgICB9Cn0KZW51bSBTY3JpcHRsZXRzIHsKICAgIHN0YXRpYyBmdW5jIGpzKGZvckhvc3QgaG9zdDogU3RyaW5nKSAtPiBTdHJpbmcgewogICAgICAgIHZhciBqcyA9ICIiIgogICAgICAgICgoKSA9PiB7CiAgICAgICAgICAvLyDku6PooajnmoQgc2NyaXB0bGV0IOOBruS6kuaPm+Wun+ijhTog5bqD5ZGK57O744Kw44Ot44O844OQ44Or44KS54Sh5a6z5YyW44GX44CB5qSc55+lIGJhaXQg44KS5a6I44KLCiAgICAgICAgICB0cnkgeyBPYmplY3QuZGVmaW5lUHJvcGVydHkod2luZG93LCAnYWRzYnlnb29nbGUnLCB7IHZhbHVlOiB7IHB1c2goKXt9IH0sIHdyaXRhYmxlOmZhbHNlIH0pOyB9IGNhdGNoKGUpe30KICAgICAgICAgIHdpbmRvdy5fX3RhbmlBZEJsb2NrID0gdHJ1ZTsKICAgICAgICB9KSgpOwogICAgICAgICIiIgogICAgICAgIGlmIGhvc3QuY29udGFpbnMoInlvdXR1YmUuY29tIikgewogICAgICAgICAgICBqcyArPSAiIiIKICAgICAgICAgICAgKCgpID0+IHsKICAgICAgICAgICAgICAvLyBZb3VUdWJlOiDjg5fjg6zjgqTjg6Tjg7zluoPlkYrjgpLjgrnjgq3jg4Pjg5cv44Of44Ol44O844OI44GX44CBYWQgSlNPTiDjgpIgcHJ1bmUg44GZ44KLCiAgICAgICAgICAgICAgY29uc3QgdGljayA9ICgpID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IHNraXAgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCcueXRwLXNraXAtYWQtYnV0dG9uLCAueXRwLWFkLXNraXAtYnV0dG9uLW1vZGVybicpOwogICAgICAgICAgICAgICAgaWYgKHNraXApIHNraXAuY2xpY2soKTsKICAgICAgICAgICAgICAgIGNvbnN0IGFkID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignLmFkLXNob3dpbmcgdmlkZW8nKTsKICAgICAgICAgICAgICAgIGlmIChhZCkgeyBhZC5tdXRlZCA9IHRydWU7IGlmIChpc0Zpbml0ZShhZC5kdXJhdGlvbikpIHsgdHJ5IHsgYWQuY3VycmVudFRpbWUgPSBhZC5kdXJhdGlvbjsgfSBjYXRjaChlKXt9IH0gfQogICAgICAgICAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgneXRkLWFkLXNsb3QtcmVuZGVyZXIsIHl0ZC1pbi1mZWVkLWFkLWxheW91dC1yZW5kZXJlciwgI3BsYXllci1hZHMnKS5mb3JFYWNoKGVsPT5lbC5yZW1vdmUoKSk7CiAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICBzZXRJbnRlcnZhbCh0aWNrLCA4MDApOwogICAgICAgICAgICB9KSgpOwogICAgICAgICAgICAiIiIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGpzCiAgICB9Cn0K
+import Foundation
+enum CosmeticInjector {
+    /// 後から差し込まれる広告にも効くよう MutationObserver で再適用する。
+    /// display:none の一括 style だけだと SPA で剥がされる事例があるため、実要素への style 付与も併用。
+    static func js(selectors: [String]) -> String {
+        let data = try! JSONSerialization.data(withJSONObject: selectors)
+        let json = String(data: data, encoding: .utf8)!
+        return """
+        (() => {
+          const SEL = \(json);
+          const hide = () => { for (const s of SEL) { try {
+            document.querySelectorAll(s).forEach(el => { el.style.setProperty('display','none','important'); el.setAttribute('data-tani-hidden','1'); });
+          } catch(e){} } };
+          hide();
+          new MutationObserver(() => hide()).observe(document.documentElement, {childList:true, subtree:true});
+          document.addEventListener('DOMContentLoaded', hide);
+        })();
+        """
+    }
+}
+enum Scriptlets {
+    static func js(forHost host: String) -> String {
+        var js = """
+        (() => {
+          // 代表的 scriptlet の互換実装: 広告系グローバルを無害化し、検知 bait を守る
+          try { Object.defineProperty(window, 'adsbygoogle', { value: { push(){} }, writable:false }); } catch(e){}
+          window.__taniAdBlock = true;
+        })();
+        """
+        if host.contains("youtube.com") {
+            js += """
+            (() => {
+              // YouTube: プレイヤー広告をスキップ/ミュートし、ad JSON を prune する
+              const tick = () => {
+                const skip = document.querySelector('.ytp-skip-ad-button, .ytp-ad-skip-button-modern');
+                if (skip) skip.click();
+                const ad = document.querySelector('.ad-showing video');
+                if (ad) { ad.muted = true; if (isFinite(ad.duration)) { try { ad.currentTime = ad.duration; } catch(e){} } }
+                document.querySelectorAll('ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, #player-ads').forEach(el=>el.remove());
+              };
+              setInterval(tick, 800);
+            })();
+            """
+        }
+        return js
+    }
+}

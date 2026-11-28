@@ -1,0 +1,37 @@
+name: Build unsigned IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Build (no signing)
+        run: |
+          xcodebuild -project ExtBrowser.xcodeproj -scheme ExtBrowser \
+            -sdk iphoneos -configuration Release \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            -derivedDataPath build/DD build
+      - name: Package IPA
+        run: |
+          mkdir -p build/Payload
+          cp -r build/DD/Build/Products/Release-iphoneos/ExtBrowser.app build/Payload/
+          cd build && zip -r ExtBrowser-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ExtBrowser-unsigned-ipa
+          path: build/ExtBrowser-unsigned.ipa
+      - name: Publish IPA to Release v0.1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.1.0 --title "TaniBrowser v0.1.0" --notes "Unsigned IPA for iOS 15. Install via SideStore/AltStore/TrollStore." || true
+          gh release upload v0.1.0 build/ExtBrowser-unsigned.ipa --clobber

@@ -1,1 +1,67 @@
-aW1wb3J0IEZvdW5kYXRpb24KLy8vIEFkYmxvY2sgUGx1cyAvIHVCbG9jayDoqJjms5Ug4oaSIFdLQ29udGVudFJ1bGVMaXN0IOWkieaPm+OAggovLy8g5aSJ5o+b44Gn44GN44Gq44GE44Or44O844OrICjmraPopo/ooajnj77jga7opIfpm5HjgarjgoLjga4sICRjc3Ag562JKSDjga8gZHJvcHBlZCDjgajjgZfjgabmlbDjgYjjgIHpu5njgaPjgablhajkvZPjgpLlo4rjgZXjgarjgYTjgIIKZW51bSBGaWx0ZXJQYXJzZXIgewogICAgc3RydWN0IFBhcnNlZCB7CiAgICAgICAgdmFyIGNvbnRlbnRSdWxlczogW1tTdHJpbmc6IEFueV1dID0gW10KICAgICAgICB2YXIgY29zbWV0aWNCeURvbWFpbjogW1N0cmluZzogW1N0cmluZ11dID0gWzpdCiAgICAgICAgdmFyIGdsb2JhbENvc21ldGljOiBbU3RyaW5nXSA9IFtdCiAgICAgICAgdmFyIGRyb3BwZWQgPSAwCiAgICB9CiAgICBzdGF0aWMgZnVuYyBwYXJzZShfIHRleHQ6IFN0cmluZykgLT4gUGFyc2VkIHsKICAgICAgICB2YXIgcCA9IFBhcnNlZCgpCiAgICAgICAgZm9yIHJhdyBpbiB0ZXh0LnNwbGl0KHNlcGFyYXRvcjogIlxuIikgewogICAgICAgICAgICBsZXQgbGluZSA9IHJhdy50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlcykKICAgICAgICAgICAgaWYgbGluZS5pc0VtcHR5IHx8IGxpbmUuaGFzUHJlZml4KCIhIikgfHwgbGluZS5oYXNQcmVmaXgoIlsiKSB7IGNvbnRpbnVlIH0KICAgICAgICAgICAgaWYgbGluZS5jb250YWlucygiI0AjIikgeyBjb250aW51ZSB9IC8vIOOCs+OCueODoeODhuOCo+ODg+OCr+S+i+WkluOBr+ewoeaYk+eJiOOBp+OBr+acquWvvuW/nCAo6Kqk44Gj44Gm6Zqg44GZ44KI44KK5a6J5YWoKQogICAgICAgICAgICBpZiBsZXQgciA9IGxpbmUucmFuZ2Uob2Y6ICIjIytqcygiKSB7IC8vIHNjcmlwdGxldCDjga8gU2NyaXB0bGV0cy5zd2lmdCDlgbTjgafmibHjgYbjgZ/jgoHjgZPjgZPjgafjga/mlbDjgaDjgZEKICAgICAgICAgICAgICAgIF8gPSByOyBjb250aW51ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIGxldCByID0gbGluZS5yYW5nZShvZjogIiMjIikgewogICAgICAgICAgICAgICAgbGV0IGRvbWFpblBhcnQgPSBTdHJpbmcobGluZVsuLjxyLmxvd2VyQm91bmRdKTsgbGV0IHNlbGVjdG9yID0gU3RyaW5nKGxpbmVbci51cHBlckJvdW5kLi4uXSkKICAgICAgICAgICAgICAgIGlmIHNlbGVjdG9yLmlzRW1wdHkgfHwgc2VsZWN0b3IuY29udGFpbnMoIjpzdHlsZSgiKSB7IHAuZHJvcHBlZCArPSAxOyBjb250aW51ZSB9CiAgICAgICAgICAgICAgICBpZiBkb21haW5QYXJ0LmlzRW1wdHkgeyBwLmdsb2JhbENvc21ldGljLmFwcGVuZChzZWxlY3RvcikgfQogICAgICAgICAgICAgICAgZWxzZSB7IGZvciBkIGluIGRvbWFpblBhcnQuc3BsaXQoc2VwYXJhdG9yOiAiLCIpIHsgcC5jb3NtZXRpY0J5RG9tYWluW1N0cmluZyhkKSwgZGVmYXVsdDogW11dLmFwcGVuZChzZWxlY3RvcikgfSB9CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIC8vIOODjeODg+ODiOODr+ODvOOCr+ODq+ODvOODqwogICAgICAgICAgICB2YXIgcnVsZSA9IGxpbmU7IHZhciBpc0V4Y2VwdGlvbiA9IGZhbHNlCiAgICAgICAgICAgIGlmIHJ1bGUuaGFzUHJlZml4KCJAQCIpIHsgaXNFeGNlcHRpb24gPSB0cnVlOyBydWxlID0gU3RyaW5nKHJ1bGUuZHJvcEZpcnN0KDIpKSB9CiAgICAgICAgICAgIHZhciBvcHRpb25zOiBbU3RyaW5nXSA9IFtdCiAgICAgICAgICAgIGlmIGxldCBpZHggPSBydWxlLmxhc3RJbmRleChvZjogIiQiKSB7IG9wdGlvbnMgPSBydWxlW3J1bGUuaW5kZXgoYWZ0ZXI6IGlkeCkuLi5dLnNwbGl0KHNlcGFyYXRvcjogIiwiKS5tYXAoU3RyaW5nLmluaXQpOyBydWxlID0gU3RyaW5nKHJ1bGVbLi48aWR4XSkgfQogICAgICAgICAgICBndWFyZCBsZXQgZmlsdGVyID0gdXJsRmlsdGVyKGZyb206IHJ1bGUpIGVsc2UgeyBwLmRyb3BwZWQgKz0gMTsgY29udGludWUgfQogICAgICAgICAgICB2YXIgdHJpZ2dlcjogW1N0cmluZzogQW55XSA9IFsidXJsLWZpbHRlciI6IGZpbHRlcl0KICAgICAgICAgICAgLy8gJGRvbWFpbj0g44Gu5Y+N5pigCiAgICAgICAgICAgIGlmIGxldCBkb21PcHQgPSBvcHRpb25zLmZpcnN0KHdoZXJlOiB7ICQwLmhhc1ByZWZpeCgiZG9tYWluPSIpIH0pIHsKICAgICAgICAgICAgICAgIGxldCBkb21haW5zID0gZG9tT3B0LmRyb3BGaXJzdCg3KS5zcGxpdChzZXBhcmF0b3I6ICJ8IikubWFwIHsgIioiICsgJDAgKyAiKiIgfQogICAgICAgICAgICAgICAgaWYgIWRvbWFpbnMuaXNFbXB0eSB7IHRyaWdnZXJbImlmLWRvbWFpbiJdID0gZG9tYWlucyB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IHJlc291cmNlVHlwZXMgPSBvcHRpb25zLmNvbXBhY3RNYXAgeyBvcHQgLT4gU3RyaW5nPyBpbgogICAgICAgICAgICAgICAgc3dpdGNoIG9wdCB7IGNhc2UgInNjcmlwdCI6IHJldHVybiAic2NyaXB0IjsgY2FzZSAiaW1hZ2UiOiByZXR1cm4gImltYWdlIjsgY2FzZSAic3R5bGVzaGVldCI6IHJldHVybiAic3R5bGUtc2hlZXQiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhc2UgInhtbGh0dHByZXF1ZXN0IjogcmV0dXJuICJyYXciOyBjYXNlICJtZWRpYSI6IHJldHVybiAibWVkaWEiOyBjYXNlICJmb250IjogcmV0dXJuICJmb250IjsgZGVmYXVsdDogcmV0dXJuIG5pbCB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgIXJlc291cmNlVHlwZXMuaXNFbXB0eSB7IHRyaWdnZXJbInJlc291cmNlLXR5cGUiXSA9IHJlc291cmNlVHlwZXMgfQogICAgICAgICAgICBpZiBvcHRpb25zLmNvbnRhaW5zKCJ0aGlyZC1wYXJ0eSIpIHsgdHJpZ2dlclsibG9hZC10eXBlIl0gPSBbInRoaXJkLXBhcnR5Il0gfQogICAgICAgICAgICBsZXQgYWN0aW9uVHlwZSA9IGlzRXhjZXB0aW9uID8gImlnbm9yZS1wcmV2aW91cy1ydWxlcyIgOiAiYmxvY2siCiAgICAgICAgICAgIHAuY29udGVudFJ1bGVzLmFwcGVuZChbInRyaWdnZXIiOiB0cmlnZ2VyLCAiYWN0aW9uIjogWyJ0eXBlIjogYWN0aW9uVHlwZV1dKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcAogICAgfQogICAgc3RhdGljIGZ1bmMgdXJsRmlsdGVyKGZyb20gcnVsZTogU3RyaW5nKSAtPiBTdHJpbmc/IHsKICAgICAgICB2YXIgciA9IHJ1bGUKICAgICAgICBpZiByLmNvbnRhaW5zKCIvIikgJiYgci5oYXNQcmVmaXgoIi8iKSAmJiByLmhhc1N1ZmZpeCgiLyIpIHsgcmV0dXJuIG5pbCB9IC8vIOato+imj+ihqOePvuODq+ODvOODq+OBryBXSyDlpInmj5vkuI3lj68KICAgICAgICB2YXIgb3V0ID0gIiIKICAgICAgICBpZiByLmhhc1ByZWZpeCgifHwiKSB7IG91dCA9ICJeaHR0cHM/Oi8vKFteL10rXFwuKT8iOyByID0gU3RyaW5nKHIuZHJvcEZpcnN0KDIpKSB9CiAgICAgICAgZWxzZSBpZiByLmhhc1ByZWZpeCgifCIpIHsgb3V0ID0gIl4iOyByID0gU3RyaW5nKHIuZHJvcEZpcnN0KCkpIH0KICAgICAgICBmb3IgY2ggaW4gciB7CiAgICAgICAgICAgIHN3aXRjaCBjaCB7CiAgICAgICAgICAgIGNhc2UgIl4iOiBvdXQgKz0gIihbXmEtekEtWjAtOV8uJS1dfCQpIgogICAgICAgICAgICBjYXNlICIqIjogb3V0ICs9ICIuKiIKICAgICAgICAgICAgY2FzZSAifCI6IG91dCArPSAiJCIKICAgICAgICAgICAgY2FzZSAiLiIsICIrIiwgIj8iLCAiKCIsICIpIiwgIlsiLCAiXSIsICJ7IiwgIn0iLCAiJCI6IG91dCArPSAiXFwiICsgU3RyaW5nKGNoKQogICAgICAgICAgICBkZWZhdWx0OiBvdXQuYXBwZW5kKGNoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQuaXNFbXB0eSA/IG5pbCA6IG91dAogICAgfQp9Cg==
+import Foundation
+/// Adblock Plus / uBlock 記法 → WKContentRuleList 変換。
+/// 変換できないルール (正規表現の複雑なもの, $csp 等) は dropped として数え、黙って全体を壊さない。
+enum FilterParser {
+    struct Parsed {
+        var contentRules: [[String: Any]] = []
+        var cosmeticByDomain: [String: [String]] = [:]
+        var globalCosmetic: [String] = []
+        var dropped = 0
+    }
+    static func parse(_ text: String) -> Parsed {
+        var p = Parsed()
+        for raw in text.split(separator: "\n") {
+            let line = raw.trimmingCharacters(in: .whitespaces)
+            if line.isEmpty || line.hasPrefix("!") || line.hasPrefix("[") { continue }
+            if line.contains("#@#") { continue } // コスメティック例外は簡易版では未対応 (誤って隠すより安全)
+            if let r = line.range(of: "##+js(") { // scriptlet は Scriptlets.swift 側で扱うためここでは数だけ
+                _ = r; continue
+            }
+            if let r = line.range(of: "##") {
+                let domainPart = String(line[..<r.lowerBound]); let selector = String(line[r.upperBound...])
+                if selector.isEmpty || selector.contains(":style(") { p.dropped += 1; continue }
+                if domainPart.isEmpty { p.globalCosmetic.append(selector) }
+                else { for d in domainPart.split(separator: ",") { p.cosmeticByDomain[String(d), default: []].append(selector) } }
+                continue
+            }
+            // ネットワークルール
+            var rule = line; var isException = false
+            if rule.hasPrefix("@@") { isException = true; rule = String(rule.dropFirst(2)) }
+            var options: [String] = []
+            if let idx = rule.lastIndex(of: "$") { options = rule[rule.index(after: idx)...].split(separator: ",").map(String.init); rule = String(rule[..<idx]) }
+            guard let filter = urlFilter(from: rule) else { p.dropped += 1; continue }
+            var trigger: [String: Any] = ["url-filter": filter]
+            // $domain= の反映
+            if let domOpt = options.first(where: { $0.hasPrefix("domain=") }) {
+                let domains = domOpt.dropFirst(7).split(separator: "|").map { "*" + $0 + "*" }
+                if !domains.isEmpty { trigger["if-domain"] = domains }
+            }
+            let resourceTypes = options.compactMap { opt -> String? in
+                switch opt { case "script": return "script"; case "image": return "image"; case "stylesheet": return "style-sheet";
+                             case "xmlhttprequest": return "raw"; case "media": return "media"; case "font": return "font"; default: return nil }
+            }
+            if !resourceTypes.isEmpty { trigger["resource-type"] = resourceTypes }
+            if options.contains("third-party") { trigger["load-type"] = ["third-party"] }
+            let actionType = isException ? "ignore-previous-rules" : "block"
+            p.contentRules.append(["trigger": trigger, "action": ["type": actionType]])
+        }
+        return p
+    }
+    static func urlFilter(from rule: String) -> String? {
+        var r = rule
+        if r.contains("/") && r.hasPrefix("/") && r.hasSuffix("/") { return nil } // 正規表現ルールは WK 変換不可
+        var out = ""
+        if r.hasPrefix("||") { out = "^https?://([^/]+\\.)?"; r = String(r.dropFirst(2)) }
+        else if r.hasPrefix("|") { out = "^"; r = String(r.dropFirst()) }
+        for ch in r {
+            switch ch {
+            case "^": out += "([^a-zA-Z0-9_.%-]|$)"
+            case "*": out += ".*"
+            case "|": out += "$"
+            case ".", "+", "?", "(", ")", "[", "]", "{", "}", "$": out += "\\" + String(ch)
+            default: out.append(ch)
+            }
+        }
+        return out.isEmpty ? nil : out
+    }
+}

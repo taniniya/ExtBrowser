@@ -1,1 +1,47 @@
-aW1wb3J0IEZvdW5kYXRpb24KLy8vIGNocm9tZS4qIC8gYnJvd3Nlci4qIOOCt+ODoOOAgldLV2ViVmlldyDjgavjga/nhKHjgYQgQVBJIOOCkiBKUyDjgaflkLjlj47jgZnjgovjgIIKLy8vIHN0b3JhZ2Ug44GvIGxvY2FsU3RvcmFnZSAo5ouh5by1SUTjgaflkI3liY3nqbrplpPliIbpm6IpLCBydW50aW1lLnNlbmRNZXNzYWdlIOOBrwovLy8g44ON44Kk44OG44Kj44OW57WM55Sx44GnIGJhY2tncm91bmQg6Zqg44GXV2ViVmlldyDjgbjkuK3ntpnjgZnjgosgKEJyb3dzZXJWaWV3Q29udHJvbGxlciDjgYzlh6bnkIYp44CCCmVudW0gQ2hyb21lU2hpbSB7CiAgICBzdGF0aWMgZnVuYyBqcyhleHRJZDogU3RyaW5nKSAtPiBTdHJpbmcgewogICAgICAgICIiIgogICAgICAgICgoKSA9PiB7CiAgICAgICAgICBpZiAod2luZG93Ll9fdGFuaVNoaW0pIHJldHVybjsgd2luZG93Ll9fdGFuaVNoaW0gPSB0cnVlOwogICAgICAgICAgY29uc3QgRVhUX0lEID0gIlwoZXh0SWQpIjsKICAgICAgICAgIGNvbnN0IHN0b3JlID0gewogICAgICAgICAgICBnZXQoaywgY2IpeyBjb25zdCBvPXt9OyBjb25zdCBrZXlzID0gaz09bnVsbD9bXTooQXJyYXkuaXNBcnJheShrKT9rOltrXSk7CiAgICAgICAgICAgICAga2V5cy5mb3JFYWNoKGtleT0+eyBjb25zdCB2ID0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oJ2V4dDonK0VYVF9JRCsnOicra2V5KTsgaWYodiE9PW51bGwpeyB0cnl7b1trZXldPUpTT04ucGFyc2Uodil9Y2F0Y2goZSl7b1trZXldPXZ9IH0gfSk7CiAgICAgICAgICAgICAgaWYgKGNiKSBjYihvKTsgcmV0dXJuIFByb21pc2UucmVzb2x2ZShvKTsgfSwKICAgICAgICAgICAgc2V0KG8sIGNiKXsgT2JqZWN0LmVudHJpZXMobykuZm9yRWFjaCgoW2ssdl0pPT5sb2NhbFN0b3JhZ2Uuc2V0SXRlbSgnZXh0OicrRVhUX0lEKyc6JytrLCBKU09OLnN0cmluZ2lmeSh2KSkpOyBpZihjYiljYigpOyByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKCk7IH0sCiAgICAgICAgICAgIHJlbW92ZShrLCBjYil7IChBcnJheS5pc0FycmF5KGspP2s6W2tdKS5mb3JFYWNoKGtleT0+bG9jYWxTdG9yYWdlLnJlbW92ZUl0ZW0oJ2V4dDonK0VYVF9JRCsnOicra2V5KSk7IGlmKGNiKWNiKCk7IHJldHVybiBQcm9taXNlLnJlc29sdmUoKTsgfQogICAgICAgICAgfTsKICAgICAgICAgIGNvbnN0IGxpc3RlbmVycyA9IFtdOwogICAgICAgICAgd2luZG93LmNocm9tZSA9IHdpbmRvdy5icm93c2VyID0gewogICAgICAgICAgICBydW50aW1lOiB7CiAgICAgICAgICAgICAgaWQ6IEVYVF9JRCwKICAgICAgICAgICAgICBnZXRVUkw6IHAgPT4gJ3RhbmktZXh0Oi8vJyArIEVYVF9JRCArICcvJyArIFN0cmluZyhwKS5yZXBsYWNlKC9eXFwvLywnJyksCiAgICAgICAgICAgICAgc2VuZE1lc3NhZ2UobXNnLCBjYil7IHdpbmRvdy53ZWJraXQ/Lm1lc3NhZ2VIYW5kbGVycz8ucnVudGltZU1lc3NhZ2U/LnBvc3RNZXNzYWdlKHtleHRJZDogRVhUX0lELCBtZXNzYWdlOiBtc2d9KTsKICAgICAgICAgICAgICAgIGlmIChjYikgc2V0VGltZW91dCgoKT0+Y2IodW5kZWZpbmVkKSwgMCk7IHJldHVybiBQcm9taXNlLnJlc29sdmUodW5kZWZpbmVkKTsgfSwKICAgICAgICAgICAgICBvbk1lc3NhZ2U6IHsgYWRkTGlzdGVuZXIoZm4peyBsaXN0ZW5lcnMucHVzaChmbik7IH0gfSwKICAgICAgICAgICAgICBsYXN0RXJyb3I6IHVuZGVmaW5lZAogICAgICAgICAgICB9LAogICAgICAgICAgICBzdG9yYWdlOiB7IGxvY2FsOiBzdG9yZSwgc3luYzogc3RvcmUsIG9uQ2hhbmdlZDogeyBhZGRMaXN0ZW5lcigpe30gfSB9LAogICAgICAgICAgICB0YWJzOiB7CiAgICAgICAgICAgICAgcXVlcnkocSwgY2IpeyBjb25zdCB0PVt7aWQ6MSwgYWN0aXZlOnRydWUsIHVybDogbG9jYXRpb24uaHJlZiwgdGl0bGU6IGRvY3VtZW50LnRpdGxlfV07IGlmKGNiKWNiKHQpOyByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKHQpOyB9LAogICAgICAgICAgICAgIHNlbmRNZXNzYWdlKGlkLCBtc2csIGNiKXsgbGlzdGVuZXJzLmZvckVhY2goZj0+Zihtc2csIHt0YWI6e2lkOjF9fSwgKCk9Pnt9KSk7IGlmKGNiKWNiKCk7IH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgLy8gd2ViUmVxdWVzdCBibG9ja2luZyDjga8gV0tXZWJWaWV3IOOBq+eEoeOBhOOAgueZu+mMsuOBoOOBkeWPl+OBkeOBpueEoeWus+WMluOBmeOCiwogICAgICAgICAgICAvLyAo44GT44KM44GM54Sh44GE44GoIHVCbG9jayDnrYnjgYzkvovlpJbjgafkuLjjgZTjgajotbfli5XlpLHmlZfjgZnjgosp44CC5a6f6Zqb44Gu6YGu5pat44Gv5YaF6JS1IEFkQmxvY2sg44GM5ouF44GG44CCCiAgICAgICAgICAgIHdlYlJlcXVlc3Q6IHsgb25CZWZvcmVSZXF1ZXN0OiB7IGFkZExpc3RlbmVyKCl7fSwgcmVtb3ZlTGlzdGVuZXIoKXt9IH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgb25IZWFkZXJzUmVjZWl2ZWQ6IHsgYWRkTGlzdGVuZXIoKXt9LCByZW1vdmVMaXN0ZW5lcigpe30gfSB9LAogICAgICAgICAgICBkZWNsYXJhdGl2ZU5ldFJlcXVlc3Q6IHsgZ2V0RW5hYmxlZFJ1bGVzZXRzOiBhc3luYyAoKSA9PiBbXSwgdXBkYXRlRW5hYmxlZFJ1bGVzZXRzOiBhc3luYyAoKSA9PiB7fSB9LAogICAgICAgICAgICBhY3Rpb246IHsgc2V0QmFkZ2VUZXh0KCl7fSwgb25DbGlja2VkOiB7IGFkZExpc3RlbmVyKCl7fSB9IH0sCiAgICAgICAgICAgIGJyb3dzZXJBY3Rpb246IHsgc2V0QmFkZ2VUZXh0KCl7fSwgb25DbGlja2VkOiB7IGFkZExpc3RlbmVyKCl7fSB9IH0sCiAgICAgICAgICAgIGkxOG46IHsgZ2V0TWVzc2FnZTogKGspID0+IGsgfSwKICAgICAgICAgICAgcGVybWlzc2lvbnM6IHsgY29udGFpbnM6IChwLCBjYik9PnsgaWYoY2IpY2IodHJ1ZSk7IHJldHVybiBQcm9taXNlLnJlc29sdmUodHJ1ZSk7IH0gfQogICAgICAgICAgfTsKICAgICAgICAgIHdpbmRvdy5fX3RhbmlPbk1lc3NhZ2UgPSAobXNnKSA9PiB7IGxpc3RlbmVycy5mb3JFYWNoKGY9PnsgdHJ5e2YobXNnLHtpZDpFWFRfSUR9LCgpPT57fSl9Y2F0Y2goZSl7fSB9KTsgfTsKICAgICAgICB9KSgpOwogICAgICAgICIiIgogICAgfQp9Cg==
+import Foundation
+/// chrome.* / browser.* シム。WKWebView には無い API を JS で吸収する。
+/// storage は localStorage (拡張IDで名前空間分離), runtime.sendMessage は
+/// ネイティブ経由で background 隠しWebView へ中継する (BrowserViewController が処理)。
+enum ChromeShim {
+    static func js(extId: String) -> String {
+        """
+        (() => {
+          if (window.__taniShim) return; window.__taniShim = true;
+          const EXT_ID = "\(extId)";
+          const store = {
+            get(k, cb){ const o={}; const keys = k==null?[]:(Array.isArray(k)?k:[k]);
+              keys.forEach(key=>{ const v = localStorage.getItem('ext:'+EXT_ID+':'+key); if(v!==null){ try{o[key]=JSON.parse(v)}catch(e){o[key]=v} } });
+              if (cb) cb(o); return Promise.resolve(o); },
+            set(o, cb){ Object.entries(o).forEach(([k,v])=>localStorage.setItem('ext:'+EXT_ID+':'+k, JSON.stringify(v))); if(cb)cb(); return Promise.resolve(); },
+            remove(k, cb){ (Array.isArray(k)?k:[k]).forEach(key=>localStorage.removeItem('ext:'+EXT_ID+':'+key)); if(cb)cb(); return Promise.resolve(); }
+          };
+          const listeners = [];
+          window.chrome = window.browser = {
+            runtime: {
+              id: EXT_ID,
+              getURL: p => 'tani-ext://' + EXT_ID + '/' + String(p).replace(/^\\//,''),
+              sendMessage(msg, cb){ window.webkit?.messageHandlers?.runtimeMessage?.postMessage({extId: EXT_ID, message: msg});
+                if (cb) setTimeout(()=>cb(undefined), 0); return Promise.resolve(undefined); },
+              onMessage: { addListener(fn){ listeners.push(fn); } },
+              lastError: undefined
+            },
+            storage: { local: store, sync: store, onChanged: { addListener(){} } },
+            tabs: {
+              query(q, cb){ const t=[{id:1, active:true, url: location.href, title: document.title}]; if(cb)cb(t); return Promise.resolve(t); },
+              sendMessage(id, msg, cb){ listeners.forEach(f=>f(msg, {tab:{id:1}}, ()=>{})); if(cb)cb(); }
+            },
+            // webRequest blocking は WKWebView に無い。登録だけ受けて無害化する
+            // (これが無いと uBlock 等が例外で丸ごと起動失敗する)。実際の遮断は内蔵 AdBlock が担う。
+            webRequest: { onBeforeRequest: { addListener(){}, removeListener(){} },
+                          onHeadersReceived: { addListener(){}, removeListener(){} } },
+            declarativeNetRequest: { getEnabledRulesets: async () => [], updateEnabledRulesets: async () => {} },
+            action: { setBadgeText(){}, onClicked: { addListener(){} } },
+            browserAction: { setBadgeText(){}, onClicked: { addListener(){} } },
+            i18n: { getMessage: (k) => k },
+            permissions: { contains: (p, cb)=>{ if(cb)cb(true); return Promise.resolve(true); } }
+          };
+          window.__taniOnMessage = (msg) => { listeners.forEach(f=>{ try{f(msg,{id:EXT_ID},()=>{})}catch(e){} }); };
+        })();
+        """
+    }
+}

@@ -1,1 +1,31 @@
-bmFtZTogRXh0QnJvd3NlcgpvcHRpb25zOgogIGJ1bmRsZUlkUHJlZml4OiBzaS5mNS50YW5pbml5YQogIGRlcGxveW1lbnRUYXJnZXQ6CiAgICBpT1M6ICIxNS4wIgpwYWNrYWdlczoKICBaSVBGb3VuZGF0aW9uOgogICAgdXJsOiBodHRwczovL2dpdGh1Yi5jb20vd2VpY2hzZWwvWklQRm91bmRhdGlvbgogICAgZnJvbTogMC45LjE5CnRhcmdldHM6CiAgRXh0QnJvd3NlcjoKICAgIHR5cGU6IGFwcGxpY2F0aW9uCiAgICBwbGF0Zm9ybTogaU9TCiAgICBzb3VyY2VzOgogICAgICAtIEV4dEJyb3dzZXIKICAgIGRlcGVuZGVuY2llczoKICAgICAgLSBwYWNrYWdlOiBaSVBGb3VuZGF0aW9uCiAgICBpbmZvOgogICAgICBwYXRoOiBFeHRCcm93c2VyL0FwcC9JbmZvLnBsaXN0CiAgICAgIHByb3BlcnRpZXM6CiAgICAgICAgVUlMYXVuY2hTdG9yeWJvYXJkTmFtZTogIiIKICAgICAgICBVSVN1cHBvcnRlZEludGVyZmFjZU9yaWVudGF0aW9uczogW1VJSW50ZXJmYWNlT3JpZW50YXRpb25Qb3J0cmFpdCwgVUlJbnRlcmZhY2VPcmllbnRhdGlvbkxhbmRzY2FwZUxlZnQsIFVJSW50ZXJmYWNlT3JpZW50YXRpb25MYW5kc2NhcGVSaWdodF0KICAgICAgICBOU0FwcFRyYW5zcG9ydFNlY3VyaXR5OiB7IE5TQWxsb3dzQXJiaXRyYXJ5TG9hZHM6IHRydWUgfQogICAgICAgIExTU3VwcG9ydHNPcGVuaW5nRG9jdW1lbnRzSW5QbGFjZTogdHJ1ZQogICAgICAgIENGQnVuZGxlRG9jdW1lbnRUeXBlczogW3sgQ0ZCdW5kbGVUeXBlTmFtZTogRXh0ZW5zaW9uIFppcCwgTFNJdGVtQ29udGVudFR5cGVzOiBbcHVibGljLnppcC1hcmNoaXZlXSwgTFNIYW5kbGVyUmFuazogQWx0ZXJuYXRlIH1dCiAgICBzZXR0aW5nczoKICAgICAgYmFzZToKICAgICAgICBQUk9EVUNUX0JVTkRMRV9JREVOVElGSUVSOiBzaS5mNS50YW5pbml5YS5leHRicm93c2VyCiAgICAgICAgU1dJRlRfVkVSU0lPTjogIjUuMCIKICAgICAgICBUQVJHRVRFRF9ERVZJQ0VfRkFNSUxZOiAiMSwyIgogICAgICAgIEFTU0VUQ0FUQUxPR19DT01QSUxFUl9BUFBJQ09OX05BTUU6ICIiCg==
+name: ExtBrowser
+options:
+  bundleIdPrefix: si.f5.taniniya
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation
+    from: 0.9.19
+targets:
+  ExtBrowser:
+    type: application
+    platform: iOS
+    sources:
+      - ExtBrowser
+    dependencies:
+      - package: ZIPFoundation
+    info:
+      path: ExtBrowser/App/Info.plist
+      properties:
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSAppTransportSecurity: { NSAllowsArbitraryLoads: true }
+        LSSupportsOpeningDocumentsInPlace: true
+        CFBundleDocumentTypes: [{ CFBundleTypeName: Extension Zip, LSItemContentTypes: [public.zip-archive], LSHandlerRank: Alternate }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: si.f5.taniniya.extbrowser
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""

@@ -1,1 +1,103 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IFdlYktpdAppbXBvcnQgWklQRm91bmRhdGlvbgoKLy8vIOaLoeW8teOBruiqreOBv+i+vOOBv+ODu+S/neaMgeODu+azqOWFpeOAgui1t+WLleOBl+OBquOBhOS6i+S+i+WvvuetljoKLy8vIC0gbWFuaWZlc3Qg6Kej5p6Q5aSx5pWX44Gv5ouh5by15Y2Y5L2N44Gn6ZqU6Zui44GX44CB5LuW44Gr5rOi5Y+K44GV44Gb44Gq44GECi8vLyAtIGNvbnRlbnQgc2NyaXB0IOOBr+ODleOCoeOCpOODq+asoOiQveOCkuS6i+WJjeODgeOCp+ODg+OCr+OBl+OAgeasoOOBkeOBn+OCguOBruOBoOOBkeOCueOCreODg+ODl+OBl+OBpuODreOCsOOBq+aui+OBmQpmaW5hbCBjbGFzcyBFeHRlbnNpb25NYW5hZ2VyOiBOU09iamVjdCB7CiAgICBzdGF0aWMgbGV0IHNoYXJlZCA9IEV4dGVuc2lvbk1hbmFnZXIoKQogICAgcHJpdmF0ZShzZXQpIHZhciBleHRlbnNpb25zOiBbSW5zdGFsbGVkRXh0ZW5zaW9uXSA9IFtdCiAgICB2YXIgYmFja2dyb3VuZFdlYlZpZXdzOiBbU3RyaW5nOiBXS1dlYlZpZXddID0gWzpdCiAgICB2YXIgcm9vdERpcjogVVJMIHsgRmlsZU1hbmFnZXIuZGVmYXVsdC51cmxzKGZvcjogLmRvY3VtZW50RGlyZWN0b3J5LCBpbjogLnVzZXJEb21haW5NYXNrKVswXS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJFeHRlbnNpb25zIikgfQoKICAgIGZ1bmMgbG9hZEluc3RhbGxlZCgpIHsKICAgICAgICB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQuY3JlYXRlRGlyZWN0b3J5KGF0OiByb290RGlyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCiAgICAgICAgZ3VhcmQgbGV0IGRpcnMgPSB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQuY29udGVudHNPZkRpcmVjdG9yeShhdDogcm9vdERpciwgaW5jbHVkaW5nUHJvcGVydGllc0ZvcktleXM6IG5pbCkgZWxzZSB7IHJldHVybiB9CiAgICAgICAgZXh0ZW5zaW9ucyA9IGRpcnMuY29tcGFjdE1hcCB7IGRpciBpbgogICAgICAgICAgICBndWFyZCBsZXQgZGF0YSA9IHRyeT8gRGF0YShjb250ZW50c09mOiBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibWFuaWZlc3QuanNvbiIpKSwKICAgICAgICAgICAgICAgICAgbGV0IG0gPSB0cnk/IEpTT05EZWNvZGVyKCkuZGVjb2RlKE1hbmlmZXN0LnNlbGYsIGZyb206IGRhdGEpIGVsc2UgewogICAgICAgICAgICAgICAgTlNMb2coIltFeHRdIG1hbmlmZXN0IHVucmVhZGFibGUsIHNraXBwZWQ6ICVAIiwgZGlyLmxhc3RQYXRoQ29tcG9uZW50KTsgcmV0dXJuIG5pbAogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBJbnN0YWxsZWRFeHRlbnNpb24oaWQ6IGRpci5sYXN0UGF0aENvbXBvbmVudCwgZGlyTmFtZTogZGlyLmxhc3RQYXRoQ29tcG9uZW50LCBtYW5pZmVzdDogbSkKICAgICAgICB9CiAgICAgICAgZXh0ZW5zaW9ucy5mb3JFYWNoKHN0YXJ0QmFja2dyb3VuZCkKICAgIH0KCiAgICAvLy8gLnppcCAo5bGV6ZaL5riI44G/5ouh5by144KS5Zu644KB44Gf44KC44GuKSAvIC5jcnggKOWFiOmgreODmOODg+ODgOOCkuiqreOBv+mjm+OBsOOBmSkg44KS5Y+W44KK6L6844KACiAgICBmdW5jIGluc3RhbGwoZnJvbSB1cmw6IFVSTCkgdGhyb3dzIC0+IEluc3RhbGxlZEV4dGVuc2lvbiB7CiAgICAgICAgbGV0IGRhdGEgPSB0cnkgRGF0YShjb250ZW50c09mOiB1cmwpCiAgICAgICAgdmFyIHppcERhdGEgPSBkYXRhCiAgICAgICAgaWYgdXJsLnBhdGhFeHRlbnNpb24ubG93ZXJjYXNlZCgpID09ICJjcngiIHsgemlwRGF0YSA9IFNlbGYuc3RyaXBDUlhIZWFkZXIoZGF0YSkgfQogICAgICAgIGxldCBpZCA9IFVVSUQoKS51dWlkU3RyaW5nLnByZWZpeCg4KS5sb3dlcmNhc2VkKCkKICAgICAgICBsZXQgZGVzdCA9IHJvb3REaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChTdHJpbmcoaWQpKQogICAgICAgIHRyeSBGaWxlTWFuYWdlci5kZWZhdWx0LmNyZWF0ZURpcmVjdG9yeShhdDogZGVzdCwgd2l0aEludGVybWVkaWF0ZURpcmVjdG9yaWVzOiB0cnVlKQogICAgICAgIGxldCB0bXAgPSBGaWxlTWFuYWdlci5kZWZhdWx0LnRlbXBvcmFyeURpcmVjdG9yeS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJcKGlkKS56aXAiKQogICAgICAgIHRyeSB6aXBEYXRhLndyaXRlKHRvOiB0bXApCiAgICAgICAgdHJ5IEZpbGVNYW5hZ2VyLmRlZmF1bHQudW56aXBJdGVtKGF0OiB0bXAsIHRvOiBkZXN0KQogICAgICAgIC8vIOODleOCqeODq+ODgOOBjDHpmo7lsaTkvZnliIbjgarloLTlkIjjgpLlkLjlj44KICAgICAgICBsZXQgbWYgPSBmaW5kTWFuaWZlc3QoaW46IGRlc3QpID8/IGRlc3QuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibWFuaWZlc3QuanNvbiIpCiAgICAgICAgZ3VhcmQgbGV0IG1kYXRhID0gdHJ5PyBEYXRhKGNvbnRlbnRzT2Y6IG1mKSwKICAgICAgICAgICAgICBsZXQgbSA9IHRyeT8gSlNPTkRlY29kZXIoKS5kZWNvZGUoTWFuaWZlc3Quc2VsZiwgZnJvbTogbWRhdGEpIGVsc2UgewogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKGRvbWFpbjogIkV4dCIsIGNvZGU6IDEsIHVzZXJJbmZvOiBbTlNMb2NhbGl6ZWREZXNjcmlwdGlvbktleTogIm1hbmlmZXN0Lmpzb24g44GM6Kqt44KB44G+44Gb44KT44Gn44GX44GfIl0pCiAgICAgICAgfQogICAgICAgIGxldCBleHQgPSBJbnN0YWxsZWRFeHRlbnNpb24oaWQ6IFN0cmluZyhpZCksIGRpck5hbWU6IFN0cmluZyhpZCksIG1hbmlmZXN0OiBtKQogICAgICAgIGV4dGVuc2lvbnMuYXBwZW5kKGV4dCk7IHN0YXJ0QmFja2dyb3VuZChleHQpCiAgICAgICAgcmV0dXJuIGV4dAogICAgfQogICAgcHJpdmF0ZSBmdW5jIGZpbmRNYW5pZmVzdChpbiBkaXI6IFVSTCkgLT4gVVJMPyB7CiAgICAgICAgaWYgRmlsZU1hbmFnZXIuZGVmYXVsdC5maWxlRXhpc3RzKGF0UGF0aDogZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoIm1hbmlmZXN0Lmpzb24iKS5wYXRoKSB7IHJldHVybiBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibWFuaWZlc3QuanNvbiIpIH0KICAgICAgICBpZiBsZXQgc3VicyA9IHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5jb250ZW50c09mRGlyZWN0b3J5KGF0OiBkaXIsIGluY2x1ZGluZ1Byb3BlcnRpZXNGb3JLZXlzOiBuaWwpIHsKICAgICAgICAgICAgZm9yIHMgaW4gc3VicyB7IGlmIEZpbGVNYW5hZ2VyLmRlZmF1bHQuZmlsZUV4aXN0cyhhdFBhdGg6IHMuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibWFuaWZlc3QuanNvbiIpLnBhdGgpIHsgcmV0dXJuIHMuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibWFuaWZlc3QuanNvbiIpIH0gfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbmlsCiAgICB9CiAgICBzdGF0aWMgZnVuYyBzdHJpcENSWEhlYWRlcihfIGQ6IERhdGEpIC0+IERhdGEgewogICAgICAgIGd1YXJkIGQuY291bnQgPiAxNiwgZFswXT09MHg0MywgZFsxXT09MHg3MiwgZFsyXT09MHgzMiwgZFszXT09MHgzNCBlbHNlIHsgcmV0dXJuIGQgfSAvLyBDcjI0CiAgICAgICAgbGV0IHZlcnNpb24gPSBkLndpdGhVbnNhZmVCeXRlcyB7ICQwLmxvYWQoZnJvbUJ5dGVPZmZzZXQ6IDQsIGFzOiBVSW50MzIuc2VsZikgfQogICAgICAgIGlmIHZlcnNpb24gPT0gMyB7CiAgICAgICAgICAgIGxldCBoZWFkZXJMZW4gPSBkLndpdGhVbnNhZmVCeXRlcyB7ICQwLmxvYWQoZnJvbUJ5dGVPZmZzZXQ6IDgsIGFzOiBVSW50MzIuc2VsZikgfQogICAgICAgICAgICByZXR1cm4gZC5zdWJkYXRhKGluOiBJbnQoMTIraGVhZGVyTGVuKS4uPGQuY291bnQpCiAgICAgICAgfQogICAgICAgIGxldCBwdWIgPSBkLndpdGhVbnNhZmVCeXRlcyB7ICQwLmxvYWQoZnJvbUJ5dGVPZmZzZXQ6IDgsIGFzOiBVSW50MzIuc2VsZikgfQogICAgICAgIGxldCBzaWcgPSBkLndpdGhVbnNhZmVCeXRlcyB7ICQwLmxvYWQoZnJvbUJ5dGVPZmZzZXQ6IDEyLCBhczogVUludDMyLnNlbGYpIH0KICAgICAgICByZXR1cm4gZC5zdWJkYXRhKGluOiBJbnQoMTYrcHViK3NpZykuLjxkLmNvdW50KQogICAgfQoKICAgIGZ1bmMgc3RhcnRCYWNrZ3JvdW5kKF8gZXh0OiBJbnN0YWxsZWRFeHRlbnNpb24pIHsKICAgICAgICBndWFyZCBleHQuZW5hYmxlZCBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBsZXQgZmlsZXMgPSBleHQubWFuaWZlc3QuYmFja2dyb3VuZD8uc2NyaXB0cyA/PyBleHQubWFuaWZlc3QuYmFja2dyb3VuZD8uc2VydmljZV93b3JrZXIubWFwIHsgWyQwXSB9ID8/IFtdCiAgICAgICAgZ3VhcmQgIWZpbGVzLmlzRW1wdHkgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGV0IGNmZyA9IFdLV2ViVmlld0NvbmZpZ3VyYXRpb24oKQogICAgICAgIGNmZy51c2VyQ29udGVudENvbnRyb2xsZXIuYWRkVXNlclNjcmlwdChXS1VzZXJTY3JpcHQoc291cmNlOiBDaHJvbWVTaGltLmpzKGV4dElkOiBleHQuaWQpLCBpbmplY3Rpb25UaW1lOiAuYXREb2N1bWVudFN0YXJ0LCBmb3JNYWluRnJhbWVPbmx5OiB0cnVlKSkKICAgICAgICBsZXQgd3YgPSBXS1dlYlZpZXcoZnJhbWU6IC56ZXJvLCBjb25maWd1cmF0aW9uOiBjZmcpCiAgICAgICAgbGV0IGRpciA9IHJvb3REaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChleHQuZGlyTmFtZSkKICAgICAgICB2YXIgaHRtbCA9ICI8aHRtbD48Ym9keT4iCiAgICAgICAgZm9yIGYgaW4gZmlsZXMgeyBpZiBsZXQganMgPSB0cnk/IFN0cmluZyhjb250ZW50c09mOiBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChmKSkgeyBodG1sICs9ICI8c2NyaXB0PlwoanMpPC9zY3JpcHQ+IiB9IH0KICAgICAgICBodG1sICs9ICI8L2JvZHk+PC9odG1sPiIKICAgICAgICB3di5sb2FkSFRNTFN0cmluZyhodG1sLCBiYXNlVVJMOiBkaXIpCiAgICAgICAgYmFja2dyb3VuZFdlYlZpZXdzW2V4dC5pZF0gPSB3diAvLyDpmqDjgZdXZWJWaWV344Gn5bi46aeQ44GV44Gb44KL77yIV0tXZWJWaWV344Gv44GT44KM44GM54Sh44GE44GoSlPjgYzmraLjgb7jgovvvIkKICAgIH0KCiAgICAvLy8g44Oa44O844K444Gr5rOo5YWl44GZ44G544GNIHVzZXIgc2NyaXB0cyDjgpIgVVJMIOOBi+OCiee1hOOBv+eri+OBpuOCiwogICAgZnVuYyB1c2VyU2NyaXB0cyhmb3IgdXJsOiBVUkwpIC0+IFtXS1VzZXJTY3JpcHRdIHsKICAgICAgICB2YXIgb3V0OiBbV0tVc2VyU2NyaXB0XSA9IFtdCiAgICAgICAgZm9yIGV4dCBpbiBleHRlbnNpb25zIHdoZXJlIGV4dC5lbmFibGVkIHsKICAgICAgICAgICAgbGV0IGRpciA9IHJvb3REaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChleHQuZGlyTmFtZSkKICAgICAgICAgICAgZm9yIGNzIGluIGV4dC5tYW5pZmVzdC5jb250ZW50X3NjcmlwdHMgPz8gW10gewogICAgICAgICAgICAgICAgZ3VhcmQgY3MubWF0Y2hlcy5jb250YWlucyh3aGVyZTogeyBtYXRjaFBhdHRlcm4oJDAsIG1hdGNoZXNVUkw6IHVybCkgfSkgZWxzZSB7IGNvbnRpbnVlIH0KICAgICAgICAgICAgICAgIGxldCB0aW1lOiBXS1VzZXJTY3JpcHRJbmplY3Rpb25UaW1lID0gY3MucnVuX2F0ID09ICJkb2N1bWVudF9zdGFydCIgPyAuYXREb2N1bWVudFN0YXJ0IDogLmF0RG9jdW1lbnRFbmQKICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoV0tVc2VyU2NyaXB0KHNvdXJjZTogQ2hyb21lU2hpbS5qcyhleHRJZDogZXh0LmlkKSwgaW5qZWN0aW9uVGltZTogdGltZSwgZm9yTWFpbkZyYW1lT25seTogIShjcy5hbGxfZnJhbWVzID8/IGZhbHNlKSkpCiAgICAgICAgICAgICAgICBmb3IgY3NzIGluIGNzLmNzcyA/PyBbXSB7IGlmIGxldCBzID0gdHJ5PyBTdHJpbmcoY29udGVudHNPZjogZGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoY3NzKSkgewogICAgICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoV0tVc2VyU2NyaXB0KHNvdXJjZTogIigoKT0+e2NvbnN0IHN0PWRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3N0eWxlJyk7c3QudGV4dENvbnRlbnQ9XChqc29uU3RyaW5nKHMpKTtkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuYXBwZW5kQ2hpbGQoc3QpfSkoKSIsIGluamVjdGlvblRpbWU6IHRpbWUsIGZvck1haW5GcmFtZU9ubHk6ICEoY3MuYWxsX2ZyYW1lcyA/PyBmYWxzZSkpKSB9IH0KICAgICAgICAgICAgICAgIGZvciBqcyBpbiBjcy5qcyA/PyBbXSB7CiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IHMgPSB0cnk/IFN0cmluZyhjb250ZW50c09mOiBkaXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChqcykpIHsKICAgICAgICAgICAgICAgICAgICAgICAgb3V0LmFwcGVuZChXS1VzZXJTY3JpcHQoc291cmNlOiBzLCBpbmplY3Rpb25UaW1lOiB0aW1lLCBmb3JNYWluRnJhbWVPbmx5OiAhKGNzLmFsbF9mcmFtZXMgPz8gZmFsc2UpKSkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgeyBOU0xvZygiW0V4dF0gbWlzc2luZyBjb250ZW50IHNjcmlwdCAlQCBpbiAlQCIsIGpzLCBleHQubWFuaWZlc3QubmFtZSkgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQKICAgIH0KICAgIGZ1bmMganNvblN0cmluZyhfIHM6IFN0cmluZykgLT4gU3RyaW5nIHsgU3RyaW5nKGRhdGE6IHRyeSEgSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDogW3NdKSwgb3B0aW9uczogW10pIC5kcm9wRmlyc3QoKS5kcm9wTGFzdCgpLmRlc2NyaXB0aW9uIH0KfQo=
+import Foundation
+import WebKit
+import ZIPFoundation
+
+/// 拡張の読み込み・保持・注入。起動しない事例対策:
+/// - manifest 解析失敗は拡張単位で隔離し、他に波及させない
+/// - content script はファイル欠落を事前チェックし、欠けたものだけスキップしてログに残す
+final class ExtensionManager: NSObject {
+    static let shared = ExtensionManager()
+    private(set) var extensions: [InstalledExtension] = []
+    var backgroundWebViews: [String: WKWebView] = [:]
+    var rootDir: URL { FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("Extensions") }
+
+    func loadInstalled() {
+        try? FileManager.default.createDirectory(at: rootDir, withIntermediateDirectories: true)
+        guard let dirs = try? FileManager.default.contentsOfDirectory(at: rootDir, includingPropertiesForKeys: nil) else { return }
+        extensions = dirs.compactMap { dir in
+            guard let data = try? Data(contentsOf: dir.appendingPathComponent("manifest.json")),
+                  let m = try? JSONDecoder().decode(Manifest.self, from: data) else {
+                NSLog("[Ext] manifest unreadable, skipped: %@", dir.lastPathComponent); return nil
+            }
+            return InstalledExtension(id: dir.lastPathComponent, dirName: dir.lastPathComponent, manifest: m)
+        }
+        extensions.forEach(startBackground)
+    }
+
+    /// .zip (展開済み拡張を固めたもの) / .crx (先頭ヘッダを読み飛ばす) を取り込む
+    func install(from url: URL) throws -> InstalledExtension {
+        let data = try Data(contentsOf: url)
+        var zipData = data
+        if url.pathExtension.lowercased() == "crx" { zipData = Self.stripCRXHeader(data) }
+        let id = UUID().uuidString.prefix(8).lowercased()
+        let dest = rootDir.appendingPathComponent(String(id))
+        try FileManager.default.createDirectory(at: dest, withIntermediateDirectories: true)
+        let tmp = FileManager.default.temporaryDirectory.appendingPathComponent("\(id).zip")
+        try zipData.write(to: tmp)
+        try FileManager.default.unzipItem(at: tmp, to: dest)
+        // フォルダが1階層余分な場合を吸収
+        let mf = findManifest(in: dest) ?? dest.appendingPathComponent("manifest.json")
+        guard let mdata = try? Data(contentsOf: mf),
+              let m = try? JSONDecoder().decode(Manifest.self, from: mdata) else {
+            throw NSError(domain: "Ext", code: 1, userInfo: [NSLocalizedDescriptionKey: "manifest.json が読めませんでした"])
+        }
+        let ext = InstalledExtension(id: String(id), dirName: String(id), manifest: m)
+        extensions.append(ext); startBackground(ext)
+        return ext
+    }
+    private func findManifest(in dir: URL) -> URL? {
+        if FileManager.default.fileExists(atPath: dir.appendingPathComponent("manifest.json").path) { return dir.appendingPathComponent("manifest.json") }
+        if let subs = try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil) {
+            for s in subs { if FileManager.default.fileExists(atPath: s.appendingPathComponent("manifest.json").path) { return s.appendingPathComponent("manifest.json") } }
+        }
+        return nil
+    }
+    static func stripCRXHeader(_ d: Data) -> Data {
+        guard d.count > 16, d[0]==0x43, d[1]==0x72, d[2]==0x32, d[3]==0x34 else { return d } // Cr24
+        let version = d.withUnsafeBytes { $0.load(fromByteOffset: 4, as: UInt32.self) }
+        if version == 3 {
+            let headerLen = d.withUnsafeBytes { $0.load(fromByteOffset: 8, as: UInt32.self) }
+            return d.subdata(in: Int(12+headerLen)..<d.count)
+        }
+        let pub = d.withUnsafeBytes { $0.load(fromByteOffset: 8, as: UInt32.self) }
+        let sig = d.withUnsafeBytes { $0.load(fromByteOffset: 12, as: UInt32.self) }
+        return d.subdata(in: Int(16+pub+sig)..<d.count)
+    }
+
+    func startBackground(_ ext: InstalledExtension) {
+        guard ext.enabled else { return }
+        let files = ext.manifest.background?.scripts ?? ext.manifest.background?.service_worker.map { [$0] } ?? []
+        guard !files.isEmpty else { return }
+        let cfg = WKWebViewConfiguration()
+        cfg.userContentController.addUserScript(WKUserScript(source: ChromeShim.js(extId: ext.id), injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        let wv = WKWebView(frame: .zero, configuration: cfg)
+        let dir = rootDir.appendingPathComponent(ext.dirName)
+        var html = "<html><body>"
+        for f in files { if let js = try? String(contentsOf: dir.appendingPathComponent(f)) { html += "<script>\(js)</script>" } }
+        html += "</body></html>"
+        wv.loadHTMLString(html, baseURL: dir)
+        backgroundWebViews[ext.id] = wv // 隠しWebViewで常駐させる（WKWebViewはこれが無いとJSが止まる）
+    }
+
+    /// ページに注入すべき user scripts を URL から組み立てる
+    func userScripts(for url: URL) -> [WKUserScript] {
+        var out: [WKUserScript] = []
+        for ext in extensions where ext.enabled {
+            let dir = rootDir.appendingPathComponent(ext.dirName)
+            for cs in ext.manifest.content_scripts ?? [] {
+                guard cs.matches.contains(where: { matchPattern($0, matchesURL: url) }) else { continue }
+                let time: WKUserScriptInjectionTime = cs.run_at == "document_start" ? .atDocumentStart : .atDocumentEnd
+                out.append(WKUserScript(source: ChromeShim.js(extId: ext.id), injectionTime: time, forMainFrameOnly: !(cs.all_frames ?? false)))
+                for css in cs.css ?? [] { if let s = try? String(contentsOf: dir.appendingPathComponent(css)) {
+                    out.append(WKUserScript(source: "(()=>{const st=document.createElement('style');st.textContent=\(jsonString(s));document.documentElement.appendChild(st)})()", injectionTime: time, forMainFrameOnly: !(cs.all_frames ?? false))) } }
+                for js in cs.js ?? [] {
+                    if let s = try? String(contentsOf: dir.appendingPathComponent(js)) {
+                        out.append(WKUserScript(source: s, injectionTime: time, forMainFrameOnly: !(cs.all_frames ?? false)))
+                    } else { NSLog("[Ext] missing content script %@ in %@", js, ext.manifest.name) }
+                }
+            }
+        }
+        return out
+    }
+    func jsonString(_ s: String) -> String { String(data: try! JSONSerialization.data(withJSONObject: [s]), options: []) .dropFirst().dropLast().description }
+}

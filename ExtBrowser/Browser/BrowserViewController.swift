@@ -1,1 +1,130 @@
-aW1wb3J0IFVJS2l0CmltcG9ydCBXZWJLaXQKaW1wb3J0IFVuaWZvcm1UeXBlSWRlbnRpZmllcnMKCmZpbmFsIGNsYXNzIEJyb3dzZXJWaWV3Q29udHJvbGxlcjogVUlWaWV3Q29udHJvbGxlciwgV0tOYXZpZ2F0aW9uRGVsZWdhdGUsIFdLU2NyaXB0TWVzc2FnZUhhbmRsZXIsIFVJRG9jdW1lbnRQaWNrZXJEZWxlZ2F0ZSB7CiAgICBwcml2YXRlIHZhciB3ZWJWaWV3OiBXS1dlYlZpZXchCiAgICBwcml2YXRlIGxldCBhZGRyZXNzQmFyID0gVUlUZXh0RmllbGQoKQogICAgcHJpdmF0ZSB2YXIgY3VycmVudFNjcmlwdHNVUkw6IFVSTD8KCiAgICBvdmVycmlkZSBmdW5jIHZpZXdEaWRMb2FkKCkgewogICAgICAgIHN1cGVyLnZpZXdEaWRMb2FkKCkKICAgICAgICB2aWV3LmJhY2tncm91bmRDb2xvciA9IC5zeXN0ZW1CYWNrZ3JvdW5kCiAgICAgICAgdGl0bGUgPSAiVGFuaUJyb3dzZXIiCiAgICAgICAgbmF2aWdhdGlvbkl0ZW0ucmlnaHRCYXJCdXR0b25JdGVtcyA9IFsKICAgICAgICAgICAgVUlCYXJCdXR0b25JdGVtKHRpdGxlOiAi5ouh5by1Iiwgc3R5bGU6IC5wbGFpbiwgdGFyZ2V0OiBzZWxmLCBhY3Rpb246ICNzZWxlY3RvcihzaG93RXh0ZW5zaW9ucykpLAogICAgICAgICAgICBVSUJhckJ1dHRvbkl0ZW0odGl0bGU6ICLoqK3lrpoiLCBzdHlsZTogLnBsYWluLCB0YXJnZXQ6IHNlbGYsIGFjdGlvbjogI3NlbGVjdG9yKHNob3dTZXR0aW5ncykpLAogICAgICAgIF0KICAgICAgICBhZGRyZXNzQmFyLmJvcmRlclN0eWxlID0gLnJvdW5kZWRSZWN0CiAgICAgICAgYWRkcmVzc0Jhci5hdXRvY2FwaXRhbGl6YXRpb25UeXBlID0gLm5vbmU7IGFkZHJlc3NCYXIuYXV0b2NvcnJlY3Rpb25UeXBlID0gLm5vCiAgICAgICAgYWRkcmVzc0Jhci5rZXlib2FyZFR5cGUgPSAuVVJMOyBhZGRyZXNzQmFyLnJldHVybktleVR5cGUgPSAuZ28KICAgICAgICBhZGRyZXNzQmFyLnBsYWNlaG9sZGVyID0gIlVSTCDjgb7jgZ/jga/mpJzntKIiCiAgICAgICAgYWRkcmVzc0Jhci5hZGRUYXJnZXQoc2VsZiwgYWN0aW9uOiAjc2VsZWN0b3IoZ29BZGRyZXNzKSwgZm9yOiAuZWRpdGluZ0RpZEVuZE9uRXhpdCkKICAgICAgICBsZXQgYmFyID0gVUlTdGFja1ZpZXcoYXJyYW5nZWRTdWJ2aWV3czogWwogICAgICAgICAgICBtYWtlQnV0dG9uKCLigLkiLCAjc2VsZWN0b3IoZ29CYWNrKSksIG1ha2VCdXR0b24oIuKAuiIsICNzZWxlY3Rvcihnb0ZvcndhcmQpKSwKICAgICAgICAgICAgYWRkcmVzc0JhciwgbWFrZUJ1dHRvbigi4oa7IiwgI3NlbGVjdG9yKHJlbG9hZFBhZ2UpKSwgbWFrZUJ1dHRvbigi77yL5ouh5by1IiwgI3NlbGVjdG9yKGltcG9ydEV4dGVuc2lvbikpLAogICAgICAgIF0pCiAgICAgICAgYmFyLnNwYWNpbmcgPSA2OyBiYXIudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQogICAgICAgIHZpZXcuYWRkU3VidmlldyhiYXIpCiAgICAgICAgTlNMYXlvdXRDb25zdHJhaW50LmFjdGl2YXRlKFtiYXIudG9wQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogdmlldy5zYWZlQXJlYUxheW91dEd1aWRlLnRvcEFuY2hvciwgY29uc3RhbnQ6IDYpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYmFyLmxlYWRpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB2aWV3LmxlYWRpbmdBbmNob3IsIGNvbnN0YW50OiA4KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJhci50cmFpbGluZ0FuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHZpZXcudHJhaWxpbmdBbmNob3IsIGNvbnN0YW50OiAtOCldKQogICAgICAgIG1ha2VXZWJWaWV3KCkKICAgICAgICBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdC5hZGRPYnNlcnZlcihzZWxmLCBzZWxlY3RvcjogI3NlbGVjdG9yKGxpc3RzQ2hhbmdlZCksIG5hbWU6IC5hZEJsb2NrTGlzdHNDaGFuZ2VkLCBvYmplY3Q6IG5pbCkKICAgICAgICBsb2FkKFVSTChzdHJpbmc6ICJodHRwczovL2V4YW1wbGUuY29tIikhKQogICAgfQogICAgcHJpdmF0ZSBmdW5jIG1ha2VCdXR0b24oXyB0OiBTdHJpbmcsIF8gYTogU2VsZWN0b3IpIC0+IFVJQnV0dG9uIHsgbGV0IGIgPSBVSUJ1dHRvbih0eXBlOiAuc3lzdGVtKTsgYi5zZXRUaXRsZSh0LCBmb3I6IC5ub3JtYWwpOyBiLmFkZFRhcmdldChzZWxmLCBhY3Rpb246IGEsIGZvcjogLnRvdWNoVXBJbnNpZGUpOyByZXR1cm4gYiB9CgogICAgcHJpdmF0ZSBmdW5jIG1ha2VXZWJWaWV3KCkgewogICAgICAgIGxldCBjZmcgPSBXS1dlYlZpZXdDb25maWd1cmF0aW9uKCkKICAgICAgICBjZmcuYWxsb3dzSW5saW5lTWVkaWFQbGF5YmFjayA9IHRydWUKICAgICAgICBBZEJsb2NrRW5naW5lLnNoYXJlZC5hdHRhY2godG86IGNmZykgLy8g44ON44Kk44OG44Kj44OW6YGu5patICjnrKwx5bGkKQogICAgICAgIGNmZy51c2VyQ29udGVudENvbnRyb2xsZXIuYWRkKHNlbGYsIG5hbWU6ICJydW50aW1lTWVzc2FnZSIpCiAgICAgICAgbGV0IHd2ID0gV0tXZWJWaWV3KGZyYW1lOiAuemVybywgY29uZmlndXJhdGlvbjogY2ZnKQogICAgICAgIHd2Lm5hdmlnYXRpb25EZWxlZ2F0ZSA9IHNlbGY7IHd2LnRyYW5zbGF0ZXNBdXRvcmVzaXppbmdNYXNrSW50b0NvbnN0cmFpbnRzID0gZmFsc2UKICAgICAgICBpZiBsZXQgb2xkID0gd2ViVmlldyB7IG9sZC5yZW1vdmVGcm9tU3VwZXJ2aWV3KCkgfQogICAgICAgIHZpZXcuYWRkU3Vidmlldyh3dik7IHdlYlZpZXcgPSB3dgogICAgICAgIE5TTGF5b3V0Q29uc3RyYWludC5hY3RpdmF0ZShbd3YudG9wQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogdmlldy5zYWZlQXJlYUxheW91dEd1aWRlLnRvcEFuY2hvciwgY29uc3RhbnQ6IDQ4KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHd2LmxlYWRpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB2aWV3LmxlYWRpbmdBbmNob3IpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd3YudHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB2aWV3LnRyYWlsaW5nQW5jaG9yKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHd2LmJvdHRvbUFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHZpZXcuYm90dG9tQW5jaG9yKV0pCiAgICB9CiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgbGlzdHNDaGFuZ2VkKCkgeyAvLyDjg5XjgqPjg6vjgr/mm7TmlrDlvozjga/kvZzjgornm7TjgZfjgabmlrDjgZfjgYQgQ29udGVudFJ1bGVMaXN0IOOCkuWKueOBi+OBm+OCiwogICAgICAgIGxldCB1cmwgPSB3ZWJWaWV3Py51cmw7IG1ha2VXZWJWaWV3KCk7IGlmIGxldCB1cmwgeyBsb2FkKHVybCkgfQogICAgfQoKICAgIGZ1bmMgbG9hZChfIHVybDogVVJMKSB7CiAgICAgICAgY3VycmVudFNjcmlwdHNVUkwgPSB1cmwKICAgICAgICAvLyDmi6HlvLUgY29udGVudF9zY3JpcHRzICsg44Kz44K544Oh44OG44Kj44OD44Kv44GvIFVSTCDkvp3lrZjjgarjga7jgafjgIHpgbfnp7vliY3jgavku5jjgZHmm7/jgYjjgosKICAgICAgICBsZXQgdWNjID0gd2ViVmlldy5jb25maWd1cmF0aW9uLnVzZXJDb250ZW50Q29udHJvbGxlcgogICAgICAgIHVjYy5yZW1vdmVBbGxVc2VyU2NyaXB0cygpCiAgICAgICAgRXh0ZW5zaW9uTWFuYWdlci5zaGFyZWQudXNlclNjcmlwdHMoZm9yOiB1cmwpLmZvckVhY2ggeyB1Y2MuYWRkVXNlclNjcmlwdCgkMCkgfQogICAgICAgIGlmIGxldCBjcyA9IEFkQmxvY2tFbmdpbmUuc2hhcmVkLmNvc21ldGljU2NyaXB0KGZvcjogdXJsKSB7IHVjYy5hZGRVc2VyU2NyaXB0KGNzKSB9CiAgICAgICAgd2ViVmlldy5sb2FkKFVSTFJlcXVlc3QodXJsOiB1cmwpKQogICAgfQogICAgZnVuYyB3ZWJWaWV3KF8gd3Y6IFdLV2ViVmlldywgZGVjaWRlUG9saWN5Rm9yIG5hdjogV0tOYXZpZ2F0aW9uQWN0aW9uLCBkZWNpc2lvbkhhbmRsZXI6IEBlc2NhcGluZyAoV0tOYXZpZ2F0aW9uQWN0aW9uUG9saWN5KSAtPiBWb2lkKSB7CiAgICAgICAgaWYgbGV0IHVybCA9IG5hdi5yZXF1ZXN0LnVybCwgdXJsLnNjaGVtZSA9PSAidGFuaS1leHQiIHsgZGVjaXNpb25IYW5kbGVyKC5jYW5jZWwpOyByZXR1cm4gfQogICAgICAgIGlmIGxldCB1cmwgPSBuYXYucmVxdWVzdC51cmwsIG5hdi5uYXZpZ2F0aW9uVHlwZSA9PSAubGlua0FjdGl2YXRlZCB7IGxvYWQodXJsKSB9CiAgICAgICAgZGVjaXNpb25IYW5kbGVyKC5hbGxvdykKICAgIH0KICAgIGZ1bmMgd2ViVmlldyhfIHd2OiBXS1dlYlZpZXcsIGRpZEZpbmlzaCBuYXY6IFdLTmF2aWdhdGlvbiEpIHsgYWRkcmVzc0Jhci50ZXh0ID0gd3YudXJsPy5hYnNvbHV0ZVN0cmluZyB9CgogICAgLy8gY2hyb21lLnJ1bnRpbWUuc2VuZE1lc3NhZ2Ug44Gu5Lit57aZIChjb250ZW50IC0+IGJhY2tncm91bmQpCiAgICBmdW5jIHVzZXJDb250ZW50Q29udHJvbGxlcihfIHVjYzogV0tVc2VyQ29udGVudENvbnRyb2xsZXIsIGRpZFJlY2VpdmUgbWVzc2FnZTogV0tTY3JpcHRNZXNzYWdlKSB7CiAgICAgICAgZ3VhcmQgbGV0IGJvZHkgPSBtZXNzYWdlLmJvZHkgYXM/IFtTdHJpbmc6IEFueV0sIGxldCBleHRJZCA9IGJvZHlbImV4dElkIl0gYXM/IFN0cmluZywKICAgICAgICAgICAgICBsZXQgYmcgPSBFeHRlbnNpb25NYW5hZ2VyLnNoYXJlZC5iYWNrZ3JvdW5kV2ViVmlld3NbZXh0SWRdIGVsc2UgeyByZXR1cm4gfQogICAgICAgIGxldCBqc29uID0gU3RyaW5nKGRhdGE6IHRyeSEgSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDogYm9keVsibWVzc2FnZSJdID8/IFs6XSksIGVuY29kaW5nOiAudXRmOCkhCiAgICAgICAgYmcuZXZhbHVhdGVKYXZhU2NyaXB0KCJ3aW5kb3cuX190YW5pT25NZXNzYWdlICYmIHdpbmRvdy5fX3RhbmlPbk1lc3NhZ2UoXChqc29uKSkiKQogICAgfQoKICAgIEBvYmpjIHByaXZhdGUgZnVuYyBnb0FkZHJlc3MoKSB7CiAgICAgICAgbGV0IHQgPSBhZGRyZXNzQmFyLnRleHQ/LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKSA/PyAiIgogICAgICAgIGlmIHQuaGFzUHJlZml4KCJodHRwIikgeyBpZiBsZXQgdSA9IFVSTChzdHJpbmc6IHQpIHsgbG9hZCh1KSB9IH0KICAgICAgICBlbHNlIGlmIHQuY29udGFpbnMoIi4iKSwgIXQuY29udGFpbnMoIiAiKSB7IGxvYWQoVVJMKHN0cmluZzogImh0dHBzOi8vIiArIHQpISkgfQogICAgICAgIGVsc2UgaWYgbGV0IHEgPSB0LmFkZGluZ1BlcmNlbnRFbmNvZGluZyh3aXRoQWxsb3dlZENoYXJhY3RlcnM6IC51cmxRdWVyeUFsbG93ZWQpIHsgbG9hZChVUkwoc3RyaW5nOiAiaHR0cHM6Ly9kdWNrZHVja2dvLmNvbS8/cT0iICsgcSkhKSB9CiAgICB9CiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgZ29CYWNrKCkgeyB3ZWJWaWV3LmdvQmFjaygpIH0KICAgIEBvYmpjIHByaXZhdGUgZnVuYyBnb0ZvcndhcmQoKSB7IHdlYlZpZXcuZ29Gb3J3YXJkKCkgfQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIHJlbG9hZFBhZ2UoKSB7IHdlYlZpZXcucmVsb2FkKCkgfQoKICAgIEBvYmpjIHByaXZhdGUgZnVuYyBpbXBvcnRFeHRlbnNpb24oKSB7CiAgICAgICAgdmFyIHR5cGVzOiBbVVRUeXBlXSA9IFsuemlwXTsgaWYgbGV0IGNyeCA9IFVUVHlwZShmaWxlbmFtZUV4dGVuc2lvbjogImNyeCIpIHsgdHlwZXMuYXBwZW5kKGNyeCkgfQogICAgICAgIGxldCBwaWNrZXIgPSBVSURvY3VtZW50UGlja2VyVmlld0NvbnRyb2xsZXIoZm9yT3BlbmluZ0NvbnRlbnRUeXBlczogdHlwZXMpCiAgICAgICAgcGlja2VyLmRlbGVnYXRlID0gc2VsZjsgcHJlc2VudChwaWNrZXIsIGFuaW1hdGVkOiB0cnVlKQogICAgfQogICAgZnVuYyBkb2N1bWVudFBpY2tlcihfIGNvbnRyb2xsZXI6IFVJRG9jdW1lbnRQaWNrZXJWaWV3Q29udHJvbGxlciwgZGlkUGlja0RvY3VtZW50c0F0IHVybHM6IFtVUkxdKSB7CiAgICAgICAgZ3VhcmQgbGV0IHVybCA9IHVybHMuZmlyc3QgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGV0IHNjb3BlZCA9IHVybC5zdGFydEFjY2Vzc2luZ1NlY3VyaXR5U2NvcGVkUmVzb3VyY2UoKTsgZGVmZXIgeyBpZiBzY29wZWQgeyB1cmwuc3RvcEFjY2Vzc2luZ1NlY3VyaXR5U2NvcGVkUmVzb3VyY2UoKSB9IH0KICAgICAgICBkbyB7IGxldCBleHQgPSB0cnkgRXh0ZW5zaW9uTWFuYWdlci5zaGFyZWQuaW5zdGFsbChmcm9tOiB1cmwpCiAgICAgICAgICAgIHRvYXN0KCLmi6HlvLXjgpLov73liqA6IFwoZXh0Lm1hbmlmZXN0Lm5hbWUpIikgfSBjYXRjaCB7IHRvYXN0KCLlpLHmlZc6IFwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIikgfQogICAgfQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIHNob3dFeHRlbnNpb25zKCkgewogICAgICAgIGxldCBtc2cgPSBFeHRlbnNpb25NYW5hZ2VyLnNoYXJlZC5leHRlbnNpb25zLm1hcCB7ICLigKIgXCgkMC5tYW5pZmVzdC5uYW1lKSB2XCgkMC5tYW5pZmVzdC52ZXJzaW9uKSIgfS5qb2luZWQoc2VwYXJhdG9yOiAiXG4iKQogICAgICAgIGxldCBhYyA9IFVJQWxlcnRDb250cm9sbGVyKHRpdGxlOiAi5ouh5by15qmf6IO9IiwgbWVzc2FnZTogbXNnLmlzRW1wdHkgPyAi44G+44Gg44GC44KK44G+44Gb44KT44CC44CM77yL5ouh5by144CN44GL44KJIC56aXAgLyAuY3J4IOOCkumBuOOCk+OBp+OBj+OBoOOBleOBhCIgOiBtc2csIHByZWZlcnJlZFN0eWxlOiAuYWxlcnQpCiAgICAgICAgZm9yIGV4dCBpbiBFeHRlbnNpb25NYW5hZ2VyLnNoYXJlZC5leHRlbnNpb25zIHdoZXJlIGV4dC5tYW5pZmVzdC5wb3B1cFBhdGggIT0gbmlsIHsKICAgICAgICAgICAgYWMuYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6ICJcKGV4dC5tYW5pZmVzdC5uYW1lKSDjga4gcG9wdXAiLCBzdHlsZTogLmRlZmF1bHQpIHsgXyBpbiBzZWxmLnNob3dQb3B1cChleHQpIH0pCiAgICAgICAgfQogICAgICAgIGFjLmFkZEFjdGlvbihVSUFsZXJ0QWN0aW9uKHRpdGxlOiAi6ZaJ44GY44KLIiwgc3R5bGU6IC5jYW5jZWwpKTsgcHJlc2VudChhYywgYW5pbWF0ZWQ6IHRydWUpCiAgICB9CiAgICBwcml2YXRlIGZ1bmMgc2hvd1BvcHVwKF8gZXh0OiBJbnN0YWxsZWRFeHRlbnNpb24pIHsKICAgICAgICBndWFyZCBsZXQgcG9wdXAgPSBleHQubWFuaWZlc3QucG9wdXBQYXRoIGVsc2UgeyByZXR1cm4gfQogICAgICAgIGxldCB2YyA9IFVJVmlld0NvbnRyb2xsZXIoKTsgbGV0IGNmZyA9IFdLV2ViVmlld0NvbmZpZ3VyYXRpb24oKQogICAgICAgIGNmZy51c2VyQ29udGVudENvbnRyb2xsZXIuYWRkVXNlclNjcmlwdChXS1VzZXJTY3JpcHQoc291cmNlOiBDaHJvbWVTaGltLmpzKGV4dElkOiBleHQuaWQpLCBpbmplY3Rpb25UaW1lOiAuYXREb2N1bWVudFN0YXJ0LCBmb3JNYWluRnJhbWVPbmx5OiB0cnVlKSkKICAgICAgICBsZXQgd3YgPSBXS1dlYlZpZXcoZnJhbWU6IC56ZXJvLCBjb25maWd1cmF0aW9uOiBjZmcpOyB2Yy52aWV3ID0gd3YKICAgICAgICBsZXQgZGlyID0gRXh0ZW5zaW9uTWFuYWdlci5zaGFyZWQucm9vdERpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KGV4dC5kaXJOYW1lKQogICAgICAgIHd2LmxvYWRGaWxlVVJMKGRpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KHBvcHVwKSwgYWxsb3dpbmdSZWFkQWNjZXNzVG86IGRpcikKICAgICAgICB2Yy5wcmVmZXJyZWRDb250ZW50U2l6ZSA9IENHU2l6ZSh3aWR0aDogMzYwLCBoZWlnaHQ6IDQ4MCk7IHZjLm1vZGFsUHJlc2VudGF0aW9uU3R5bGUgPSAuZm9ybVNoZWV0CiAgICAgICAgcHJlc2VudCh2YywgYW5pbWF0ZWQ6IHRydWUpCiAgICB9CiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgc2hvd1NldHRpbmdzKCkgewogICAgICAgIGxldCBzID0gQWRCbG9ja0VuZ2luZS5zaGFyZWQuc3RhdHMKICAgICAgICBsZXQgbXNnID0gIuW6g+WRiuODluODreODg+OCrzogXChBZEJsb2NrRW5naW5lLnNoYXJlZC5lbmFibGVkID8gIk9OIiA6ICJPRkYiKVxu5pyJ5Yq544Oq44K544OI5aGKOiBcKHMuYmxvY2tlZExpc3RzKSAvIOWkieaPm+OBp+OBjeOBmumZpOWkljogXChzLmRyb3BwZWRSdWxlcynku7ZcbuODleOCo+ODq+OCv+OBrzPml6XjgZTjgajjgavoh6rli5Xmm7TmlrAiCiAgICAgICAgbGV0IGFjID0gVUlBbGVydENvbnRyb2xsZXIodGl0bGU6ICLoqK3lrpoiLCBtZXNzYWdlOiBtc2csIHByZWZlcnJlZFN0eWxlOiAuYWxlcnQpCiAgICAgICAgYWMuYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6IEFkQmxvY2tFbmdpbmUuc2hhcmVkLmVuYWJsZWQgPyAi5bqD5ZGK44OW44Ot44OD44KvIE9GRiIgOiAi5bqD5ZGK44OW44Ot44OD44KvIE9OIiwgc3R5bGU6IC5kZWZhdWx0KSB7IF8gaW4KICAgICAgICAgICAgQWRCbG9ja0VuZ2luZS5zaGFyZWQuZW5hYmxlZC50b2dnbGUoKTsgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChBZEJsb2NrRW5naW5lLnNoYXJlZC5lbmFibGVkLCBmb3JLZXk6ICJhZGJsb2NrIik7IHNlbGYubGlzdHNDaGFuZ2VkKCkKICAgICAgICB9KQogICAgICAgIGFjLmFkZEFjdGlvbihVSUFsZXJ0QWN0aW9uKHRpdGxlOiAi44OV44Kj44Or44K/5LuK44GZ44GQ5pu05pawIiwgc3R5bGU6IC5kZWZhdWx0KSB7IF8gaW4gQWRCbG9ja0VuZ2luZS5zaGFyZWQudXBkYXRlRmlsdGVycyB7IHNlbGYudG9hc3QoIuODleOCo+ODq+OCv+abtOaWsOWujOS6hiIpIH0gfSkKICAgICAgICBhYy5hZGRBY3Rpb24oVUlBbGVydEFjdGlvbih0aXRsZTogIumWieOBmOOCiyIsIHN0eWxlOiAuY2FuY2VsKSk7IHByZXNlbnQoYWMsIGFuaW1hdGVkOiB0cnVlKQogICAgfQogICAgcHJpdmF0ZSBmdW5jIHRvYXN0KF8gczogU3RyaW5nKSB7IGxldCBhYyA9IFVJQWxlcnRDb250cm9sbGVyKHRpdGxlOiBuaWwsIG1lc3NhZ2U6IHMsIHByZWZlcnJlZFN0eWxlOiAuYWxlcnQpOyBwcmVzZW50KGFjLCBhbmltYXRlZDogdHJ1ZSk7IERpc3BhdGNoUXVldWUubWFpbi5hc3luY0FmdGVyKGRlYWRsaW5lOiAubm93KCkgKyAxLjYpIHsgYWMuZGlzbWlzcyhhbmltYXRlZDogdHJ1ZSkgfSB9Cn0K
+import UIKit
+import WebKit
+import UniformTypeIdentifiers
+
+final class BrowserViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHandler, UIDocumentPickerDelegate {
+    private var webView: WKWebView!
+    private let addressBar = UITextField()
+    private var currentScriptsURL: URL?
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        view.backgroundColor = .systemBackground
+        title = "TaniBrowser"
+        navigationItem.rightBarButtonItems = [
+            UIBarButtonItem(title: "拡張", style: .plain, target: self, action: #selector(showExtensions)),
+            UIBarButtonItem(title: "設定", style: .plain, target: self, action: #selector(showSettings)),
+        ]
+        addressBar.borderStyle = .roundedRect
+        addressBar.autocapitalizationType = .none; addressBar.autocorrectionType = .no
+        addressBar.keyboardType = .URL; addressBar.returnKeyType = .go
+        addressBar.placeholder = "URL または検索"
+        addressBar.addTarget(self, action: #selector(goAddress), for: .editingDidEndOnExit)
+        let bar = UIStackView(arrangedSubviews: [
+            makeButton("‹", #selector(goBack)), makeButton("›", #selector(goForward)),
+            addressBar, makeButton("↻", #selector(reloadPage)), makeButton("＋拡張", #selector(importExtension)),
+        ])
+        bar.spacing = 6; bar.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(bar)
+        NSLayoutConstraint.activate([bar.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 6),
+                                     bar.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 8),
+                                     bar.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -8)])
+        makeWebView()
+        NotificationCenter.default.addObserver(self, selector: #selector(listsChanged), name: .adBlockListsChanged, object: nil)
+        load(URL(string: "https://example.com")!)
+    }
+    private func makeButton(_ t: String, _ a: Selector) -> UIButton { let b = UIButton(type: .system); b.setTitle(t, for: .normal); b.addTarget(self, action: a, for: .touchUpInside); return b }
+
+    private func makeWebView() {
+        let cfg = WKWebViewConfiguration()
+        cfg.allowsInlineMediaPlayback = true
+        AdBlockEngine.shared.attach(to: cfg) // ネイティブ遮断 (第1層)
+        cfg.userContentController.add(self, name: "runtimeMessage")
+        let wv = WKWebView(frame: .zero, configuration: cfg)
+        wv.navigationDelegate = self; wv.translatesAutoresizingMaskIntoConstraints = false
+        if let old = webView { old.removeFromSuperview() }
+        view.addSubview(wv); webView = wv
+        NSLayoutConstraint.activate([wv.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 48),
+                                     wv.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+                                     wv.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+                                     wv.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
+    }
+    @objc private func listsChanged() { // フィルタ更新後は作り直して新しい ContentRuleList を効かせる
+        let url = webView?.url; makeWebView(); if let url { load(url) }
+    }
+
+    func load(_ url: URL) {
+        currentScriptsURL = url
+        // 拡張 content_scripts + コスメティックは URL 依存なので、遷移前に付け替える
+        let ucc = webView.configuration.userContentController
+        ucc.removeAllUserScripts()
+        ExtensionManager.shared.userScripts(for: url).forEach { ucc.addUserScript($0) }
+        if let cs = AdBlockEngine.shared.cosmeticScript(for: url) { ucc.addUserScript(cs) }
+        webView.load(URLRequest(url: url))
+    }
+    func webView(_ wv: WKWebView, decidePolicyFor nav: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+        if let url = nav.request.url, url.scheme == "tani-ext" { decisionHandler(.cancel); return }
+        if let url = nav.request.url, nav.navigationType == .linkActivated { load(url) }
+        decisionHandler(.allow)
+    }
+    func webView(_ wv: WKWebView, didFinish nav: WKNavigation!) { addressBar.text = wv.url?.absoluteString }
+
+    // chrome.runtime.sendMessage の中継 (content -> background)
+    func userContentController(_ ucc: WKUserContentController, didReceive message: WKScriptMessage) {
+        guard let body = message.body as? [String: Any], let extId = body["extId"] as? String,
+              let bg = ExtensionManager.shared.backgroundWebViews[extId] else { return }
+        let json = String(data: try! JSONSerialization.data(withJSONObject: body["message"] ?? [:]), encoding: .utf8)!
+        bg.evaluateJavaScript("window.__taniOnMessage && window.__taniOnMessage(\(json))")
+    }
+
+    @objc private func goAddress() {
+        let t = addressBar.text?.trimmingCharacters(in: .whitespaces) ?? ""
+        if t.hasPrefix("http") { if let u = URL(string: t) { load(u) } }
+        else if t.contains("."), !t.contains(" ") { load(URL(string: "https://" + t)!) }
+        else if let q = t.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) { load(URL(string: "https://duckduckgo.com/?q=" + q)!) }
+    }
+    @objc private func goBack() { webView.goBack() }
+    @objc private func goForward() { webView.goForward() }
+    @objc private func reloadPage() { webView.reload() }
+
+    @objc private func importExtension() {
+        var types: [UTType] = [.zip]; if let crx = UTType(filenameExtension: "crx") { types.append(crx) }
+        let picker = UIDocumentPickerViewController(forOpeningContentTypes: types)
+        picker.delegate = self; present(picker, animated: true)
+    }
+    func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
+        guard let url = urls.first else { return }
+        let scoped = url.startAccessingSecurityScopedResource(); defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        do { let ext = try ExtensionManager.shared.install(from: url)
+            toast("拡張を追加: \(ext.manifest.name)") } catch { toast("失敗: \(error.localizedDescription)") }
+    }
+    @objc private func showExtensions() {
+        let msg = ExtensionManager.shared.extensions.map { "• \($0.manifest.name) v\($0.manifest.version)" }.joined(separator: "\n")
+        let ac = UIAlertController(title: "拡張機能", message: msg.isEmpty ? "まだありません。「＋拡張」から .zip / .crx を選んでください" : msg, preferredStyle: .alert)
+        for ext in ExtensionManager.shared.extensions where ext.manifest.popupPath != nil {
+            ac.addAction(UIAlertAction(title: "\(ext.manifest.name) の popup", style: .default) { _ in self.showPopup(ext) })
+        }
+        ac.addAction(UIAlertAction(title: "閉じる", style: .cancel)); present(ac, animated: true)
+    }
+    private func showPopup(_ ext: InstalledExtension) {
+        guard let popup = ext.manifest.popupPath else { return }
+        let vc = UIViewController(); let cfg = WKWebViewConfiguration()
+        cfg.userContentController.addUserScript(WKUserScript(source: ChromeShim.js(extId: ext.id), injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        let wv = WKWebView(frame: .zero, configuration: cfg); vc.view = wv
+        let dir = ExtensionManager.shared.rootDir.appendingPathComponent(ext.dirName)
+        wv.loadFileURL(dir.appendingPathComponent(popup), allowingReadAccessTo: dir)
+        vc.preferredContentSize = CGSize(width: 360, height: 480); vc.modalPresentationStyle = .formSheet
+        present(vc, animated: true)
+    }
+    @objc private func showSettings() {
+        let s = AdBlockEngine.shared.stats
+        let msg = "広告ブロック: \(AdBlockEngine.shared.enabled ? "ON" : "OFF")\n有効リスト塊: \(s.blockedLists) / 変換できず除外: \(s.droppedRules)件\nフィルタは3日ごとに自動更新"
+        let ac = UIAlertController(title: "設定", message: msg, preferredStyle: .alert)
+        ac.addAction(UIAlertAction(title: AdBlockEngine.shared.enabled ? "広告ブロック OFF" : "広告ブロック ON", style: .default) { _ in
+            AdBlockEngine.shared.enabled.toggle(); UserDefaults.standard.set(AdBlockEngine.shared.enabled, forKey: "adblock"); self.listsChanged()
+        })
+        ac.addAction(UIAlertAction(title: "フィルタ今すぐ更新", style: .default) { _ in AdBlockEngine.shared.updateFilters { self.toast("フィルタ更新完了") } })
+        ac.addAction(UIAlertAction(title: "閉じる", style: .cancel)); present(ac, animated: true)
+    }
+    private func toast(_ s: String) { let ac = UIAlertController(title: nil, message: s, preferredStyle: .alert); present(ac, animated: true); DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) { ac.dismiss(animated: true) } }
+}

@@ -1,1 +1,14 @@
-aW1wb3J0IFVJS2l0CkBtYWluCmNsYXNzIEFwcERlbGVnYXRlOiBVSVJlc3BvbmRlciwgVUlBcHBsaWNhdGlvbkRlbGVnYXRlIHsKICAgIHZhciB3aW5kb3c6IFVJV2luZG93PwogICAgZnVuYyBhcHBsaWNhdGlvbihfIGFwcDogVUlBcHBsaWNhdGlvbiwgZGlkRmluaXNoTGF1bmNoaW5nV2l0aE9wdGlvbnMgbzogW1VJQXBwbGljYXRpb24uTGF1bmNoT3B0aW9uc0tleTogQW55XT8pIC0+IEJvb2wgewogICAgICAgIGxldCB3ID0gVUlXaW5kb3coZnJhbWU6IFVJU2NyZWVuLm1haW4uYm91bmRzKQogICAgICAgIHcucm9vdFZpZXdDb250cm9sbGVyID0gVUlOYXZpZ2F0aW9uQ29udHJvbGxlcihyb290Vmlld0NvbnRyb2xsZXI6IEJyb3dzZXJWaWV3Q29udHJvbGxlcigpKQogICAgICAgIHcubWFrZUtleUFuZFZpc2libGUoKTsgd2luZG93ID0gdwogICAgICAgIEFkQmxvY2tFbmdpbmUuc2hhcmVkLmJvb3RzdHJhcEJ1bmRsZWRSdWxlcygpIC8vIOi1t+WLleebtOW+jOOBi+OCieWKueOBi+OBm+OCiwogICAgICAgIEFkQmxvY2tFbmdpbmUuc2hhcmVkLnVwZGF0ZUZpbHRlcnNJZlN0YWxlKCkgIC8vIOijj+OBp+WujOWFqOeJiOOBuOabtOaWsAogICAgICAgIEV4dGVuc2lvbk1hbmFnZXIuc2hhcmVkLmxvYWRJbnN0YWxsZWQoKQogICAgICAgIHJldHVybiB0cnVlCiAgICB9Cn0K
+import UIKit
+@main
+class AppDelegate: UIResponder, UIApplicationDelegate {
+    var window: UIWindow?
+    func application(_ app: UIApplication, didFinishLaunchingWithOptions o: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        let w = UIWindow(frame: UIScreen.main.bounds)
+        w.rootViewController = UINavigationController(rootViewController: BrowserViewController())
+        w.makeKeyAndVisible(); window = w
+        AdBlockEngine.shared.bootstrapBundledRules() // 起動直後から効かせる
+        AdBlockEngine.shared.updateFiltersIfStale()  // 裏で完全版へ更新
+        ExtensionManager.shared.loadInstalled()
+        return true
+    }
+}

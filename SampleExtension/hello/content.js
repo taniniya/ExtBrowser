@@ -1,1 +1,7 @@
-KCgpID0+IHsKICBjb25zdCBkID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnZGl2Jyk7CiAgZC50ZXh0Q29udGVudCA9ICfmi6HlvLVPSyc7CiAgZC5zdHlsZS5jc3NUZXh0ID0gJ3Bvc2l0aW9uOmZpeGVkO3JpZ2h0OjEycHg7Ym90dG9tOjEycHg7ei1pbmRleDo5OTk5OTk7YmFja2dyb3VuZDojMTExO2NvbG9yOiNmZmY7cGFkZGluZzo2cHggMTBweDtib3JkZXItcmFkaXVzOjk5OXB4O2ZvbnQ6MTNweCBzYW5zLXNlcmlmJzsKICBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuYXBwZW5kQ2hpbGQoZCk7CiAgY2hyb21lLnN0b3JhZ2UubG9jYWwuc2V0KHsgbGFzdFZpc2l0OiBsb2NhdGlvbi5ocmVmIH0pOwp9KSgpOwo=
+(() => {
+  const d = document.createElement('div');
+  d.textContent = '拡張OK';
+  d.style.cssText = 'position:fixed;right:12px;bottom:12px;z-index:999999;background:#111;color:#fff;padding:6px 10px;border-radius:999px;font:13px sans-serif';
+  document.documentElement.appendChild(d);
+  chrome.storage.local.set({ lastVisit: location.href });
+})();
