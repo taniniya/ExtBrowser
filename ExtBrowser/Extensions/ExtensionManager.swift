@@ -45,6 +45,40 @@ final class ExtensionManager: NSObject {
         extensions.append(ext); startBackground(ext)
         return ext
     }
+    /// データから直接インストール (Web Store の CRX 用)。crxID があればそれを ID/フォルダ名にして上書き更新できる
+    func installFromData(_ data: Data, crxID: String? = nil) throws -> InstalledExtension {
+        var zipData = data
+        if data.count > 4, data[0] == 0x43, data[1] == 0x72, data[2] == 0x32, data[3] == 0x34 { zipData = Self.stripCRXHeader(data) }
+        let id = crxID ?? String(UUID().uuidString.prefix(8).lowercased())
+        let dest = rootDir.appendingPathComponent(id)
+        // 更新時は旧フォルダと旧エントリを消してから展開
+        try? FileManager.default.removeItem(at: dest)
+        extensions.removeAll { $0.id == id }
+        if let bg = backgroundWebViews[id] { bg.stopLoading(); backgroundWebViews[id] = nil }
+        try FileManager.default.createDirectory(at: dest, withIntermediateDirectories: true)
+        let tmp = FileManager.default.temporaryDirectory.appendingPathComponent("\(id).zip")
+        try zipData.write(to: tmp)
+        try FileManager.default.unzipItem(at: tmp, to: dest)
+        // manifest が1階層下にある場合は中身を持ち上げる
+        if !FileManager.default.fileExists(atPath: dest.appendingPathComponent("manifest.json").path),
+           let mf = findManifest(in: dest) {
+            let sub = mf.deletingLastPathComponent()
+            for item in (try? FileManager.default.contentsOfDirectory(at: sub, includingPropertiesForKeys: nil)) ?? [] {
+                try? FileManager.default.moveItem(at: item, to: dest.appendingPathComponent(item.lastPathComponent))
+            }
+            try? FileManager.default.removeItem(at: sub)
+        }
+        guard let mdata = try? Data(contentsOf: dest.appendingPathComponent("manifest.json")),
+              let m = try? JSONDecoder().decode(Manifest.self, from: mdata) else {
+            throw NSError(domain: "Ext", code: 1, userInfo: [NSLocalizedDescriptionKey: "manifest.json が読めませんでした"])
+        }
+        let ext = InstalledExtension(id: id, dirName: id, manifest: m)
+        extensions.append(ext); startBackground(ext)
+        return ext
+    }
+    /// その ID の拡張が入っているか
+    func isInstalled(id: String) -> Bool { extensions.contains { $0.id == id } }
+
     private func findManifest(in dir: URL) -> URL? {
         if FileManager.default.fileExists(atPath: dir.appendingPathComponent("manifest.json").path) { return dir.appendingPathComponent("manifest.json") }
         if let subs = try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil) {

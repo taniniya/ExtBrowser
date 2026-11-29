@@ -33,3 +33,10 @@ Xcode がある場合は `brew install xcodegen && xcodegen generate && open Ext
 - AdGuard Japanese filter
 - uBlock filters (変換可能なものだけ取り込む)
 初回起動時は同梱済みの最小リストで即ブロック開始し、裏で完全版をDL/コンパイルする（「起動直後は効かない」対策）。
+
+## Chrome Web Store から直接インストール (v0.3.0〜)
+
+- ストアの詳細ページを開くとインストール確認ダイアログが出ます
+- メニュー → 拡張機能 →「Chrome Web Store を開く」「ストアのURL / IDから追加」も使えます
+- 取得は Chrome 公式の update2/crx 配信から CRX をダウンロードし、ID をフォルダ名にして保存するので再インストール=更新になります
+- ファイル取り込み (.zip/.crx) も従来通り使えます

@@ -17,6 +17,7 @@ final class BrowserRootViewController: UIViewController {
     private let suggestionsTable = UITableView()
     private var suggestions: [String] = []
     private var barBottomConstraint: NSLayoutConstraint!
+    private var lastStorePromptID: String?
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -321,7 +322,7 @@ extension BrowserRootViewController: UITableViewDataSource, UITableViewDelegate 
 
 // MARK: - Tab delegate
 extension BrowserRootViewController: BrowserTabDelegate {
-    func tabDidUpdate(_ tab: BrowserTab) { if tab === activeTab { updateChrome() } }
+    func tabDidUpdate(_ tab: BrowserTab) { if tab === activeTab { updateChrome(); checkWebStore(tab) } }
     func tab(_ tab: BrowserTab, blockedCountChanged count: Int) { if tab === activeTab { updateChrome() } }
     func tab(_ tab: BrowserTab, requestNewTabWith url: URL) { newTab(url: url) }
     func tab(_ tab: BrowserTab, downloadFinished name: String) { toast("ダウンロード完了: \(name)") }
@@ -329,12 +330,53 @@ extension BrowserRootViewController: BrowserTabDelegate {
 
 // MARK: - Extensions
 extension BrowserRootViewController: UIDocumentPickerDelegate {
+    /// ストア詳細ページを開いたらインストール確認を出す (同じIDは連続で出さない)
+    private func checkWebStore(_ tab: BrowserTab) {
+        guard presentedViewController == nil, !addressField.isEditing,
+              let url = tab.url, let id = WebStoreInstaller.extractID(from: url) else { return }
+        guard id != lastStorePromptID else { return }
+        lastStorePromptID = id
+        let installed = ExtensionManager.shared.isInstalled(id: id)
+        let ac = UIAlertController(
+            title: installed ? "この拡張機能はインストール済みです" : "拡張機能をインストールしますか？",
+            message: "Chrome Web Store の拡張機能です。\\nID: \(id)\\n\\n※ TaniBrowser の互換レイヤーで動かします。対応していない API を使う拡張は一部機能が動きません。",
+            preferredStyle: .alert)
+        ac.addAction(UIAlertAction(title: installed ? "再インストール (更新)" : "インストール", style: .default) { _ in self.performStoreInstall(id: id) })
+        ac.addAction(UIAlertAction(title: "キャンセル", style: .cancel))
+        present(ac, animated: true)
+    }
+    private func installByText() {
+        let ac = UIAlertController(title: "ストアから追加", message: "Chrome Web Store の詳細ページURL、または拡張IDを貼り付けてください", preferredStyle: .alert)
+        ac.addTextField { tf in tf.placeholder = "https://chromewebstore.google.com/detail/…"; tf.autocapitalizationType = .none; tf.autocorrectionType = .no }
+        ac.addAction(UIAlertAction(title: "インストール", style: .default) { _ in
+            let text = ac.textFields?.first?.text ?? ""
+            guard let id = WebStoreInstaller.extractID(from: text) else { self.toast("URL / ID を読み取れませんでした"); return }
+            self.performStoreInstall(id: id)
+        })
+        ac.addAction(UIAlertAction(title: "キャンセル", style: .cancel))
+        present(ac, animated: true)
+    }
+    private func performStoreInstall(id: String) {
+        let progress = UIAlertController(title: "ダウンロード中…", message: "Chrome Web Store から取得しています", preferredStyle: .alert)
+        present(progress, animated: true)
+        WebStoreInstaller.install(id: id) { [weak self] result in
+            guard let self else { return }
+            progress.dismiss(animated: true) {
+                switch result {
+                case .success(let ext): self.toast("インストール完了: \(ext.manifest.name) v\(ext.manifest.version)")
+                case .failure(let e): self.toast("失敗: \(e.localizedDescription)")
+                }
+            }
+        }
+    }
     func showExtensions() {
         let msg = ExtensionManager.shared.extensions.map { "• \($0.manifest.name) v\($0.manifest.version)" }.joined(separator: "\n")
         let ac = UIAlertController(title: "拡張機能", message: msg.isEmpty ? "まだありません" : msg, preferredStyle: .alert)
         for ext in ExtensionManager.shared.extensions where ext.manifest.popupPath != nil {
             ac.addAction(UIAlertAction(title: "\(ext.manifest.name) の popup", style: .default) { _ in self.showPopup(ext) })
         }
+        ac.addAction(UIAlertAction(title: "Chrome Web Store を開く", style: .default) { _ in self.newTab(url: WebStoreInstaller.storeHome) })
+        ac.addAction(UIAlertAction(title: "ストアのURL / IDから追加", style: .default) { _ in self.installByText() })
         ac.addAction(UIAlertAction(title: "拡張を追加 (.zip/.crx)", style: .default) { _ in self.importExtension() })
         ac.addAction(UIAlertAction(title: "閉じる", style: .cancel)); present(ac, animated: true)
     }
