@@ -65,8 +65,16 @@ final class BrowserTab: NSObject {
     func captureSnapshot() {
         webView.takeSnapshot(with: nil) { [weak self] img, _ in if let img { self?.snapshot = img } }
     }
+    static let safariDesktopUA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15"
+    static let chromeDesktopUA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    /// Chrome Web Store はモバイルUAだと「パソコンでのみ利用可能」で弾くため、ストア表示中はデスクトップChrome UAにする
+    static func isStoreHost(_ host: String?) -> Bool { host == "chromewebstore.google.com" || host == "chrome.google.com" }
+    func effectiveUA(for url: URL?) -> String? {
+        if Self.isStoreHost(url?.host) { return Self.chromeDesktopUA }
+        return desktopUA ? Self.safariDesktopUA : nil
+    }
     var desktopUA: Bool = false {
-        didSet { webView.customUserAgent = desktopUA ? "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15" : nil; webView.reload() }
+        didSet { webView.customUserAgent = effectiveUA(for: webView.url); webView.reload() }
     }
 }
 
@@ -92,6 +100,19 @@ extension BrowserTab: WKScriptMessageHandler {
 }
 
 extension BrowserTab: WKNavigationDelegate, WKUIDelegate {
+    func webView(_ wv: WKWebView, decidePolicyFor navigationAction: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+        guard navigationAction.targetFrame?.isMainFrame == true,
+              let url = navigationAction.request.url,
+              (navigationAction.request.httpMethod ?? "GET") == "GET" else { decisionHandler(.allow); return }
+        let ua = effectiveUA(for: url)
+        if wv.customUserAgent != ua {
+            wv.customUserAgent = ua
+            decisionHandler(.cancel)
+            wv.load(URLRequest(url: url))
+            return
+        }
+        decisionHandler(.allow)
+    }
     func webView(_ wv: WKWebView, didFinish navigation: WKNavigation!) {
         if !isPrivate, let u = wv.url { DataStore.shared.addHistory(title: wv.title ?? "", url: u.absoluteString) }
         captureSnapshot()

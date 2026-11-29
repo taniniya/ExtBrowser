@@ -3,6 +3,6 @@
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>ExtBrowser</string>
 <key>CFBundleDisplayName</key><string>TaniBrowser</string>
-<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleShortVersionString</key><string>0.3.1</string>
 <key>CFBundleVersion</key><string>1</string>
 </dict></plist>
